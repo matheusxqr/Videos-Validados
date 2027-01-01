@@ -1,0 +1,797 @@
+{
+  "fonte": "P1 A final.mp4",
+  "duracao_s": 30.3333,
+  "fps": 60,
+  "desconto_s": 3.433333333333333,
+  "bpm": 152,
+  "tom": "Mi menor (estimativa)",
+  "compasso": "4/4 provável, sensação de 76 BPM",
+  "metodo": "Tempos em segundos no MP4. LUFS integrados por seção em cama.wav x 0,6. Batidas estimadas por fluxo espectral, inclusive projeções nas pausas. Corte = mudança editorial de plano, inclusive preto e entrada da revelação. Tolerância de 50 ms. Efeitos: pico alvo antes da soma. texto_sobe pertence ao acervo Apple, demais ao kit tech.",
+  "secoes": [
+    {
+      "ini": 0.0,
+      "fim": 1.5,
+      "nome": "Gancho",
+      "energia_lufs": -40.8,
+      "papel": "Fixar a frase com som de câmera",
+      "lateral_central_db": -7.1,
+      "cortes": 1,
+      "na_batida": 0,
+      "media_plano_s": 0.75
+    },
+    {
+      "ini": 1.5,
+      "fim": 9.2,
+      "nome": "Escala",
+      "energia_lufs": -23.1,
+      "papel": "Dar escala ao argumento",
+      "lateral_central_db": -3.0,
+      "cortes": 14,
+      "na_batida": 1,
+      "media_plano_s": 0.55
+    },
+    {
+      "ini": 9.2,
+      "fim": 11.5667,
+      "nome": "Retratos",
+      "energia_lufs": -22.1,
+      "papel": "Acelerar com rostos",
+      "lateral_central_db": -2.1,
+      "cortes": 10,
+      "na_batida": 3,
+      "media_plano_s": 0.2367
+    },
+    {
+      "ini": 11.5667,
+      "fim": 15.8,
+      "nome": "Cabeça",
+      "energia_lufs": -22.0,
+      "papel": "Criar tensão interna",
+      "lateral_central_db": -11.9,
+      "cortes": 7,
+      "na_batida": 2,
+      "media_plano_s": 0.6048
+    },
+    {
+      "ini": 15.8,
+      "fim": 17.8,
+      "nome": "Suspensão",
+      "energia_lufs": -23.6,
+      "papel": "Destacar a palavra e o preto",
+      "lateral_central_db": -17.0,
+      "cortes": 1,
+      "na_batida": 0,
+      "media_plano_s": 1.0
+    },
+    {
+      "ini": 17.8,
+      "fim": 24.17,
+      "nome": "Interface",
+      "energia_lufs": -21.6,
+      "papel": "Acumular atritos",
+      "lateral_central_db": -10.7,
+      "cortes": 8,
+      "na_batida": 1,
+      "media_plano_s": 0.7078
+    },
+    {
+      "ini": 24.17,
+      "fim": 25.54,
+      "nome": "Decisão",
+      "energia_lufs": -51.2,
+      "papel": "Isolar a escolha",
+      "lateral_central_db": -8.8,
+      "cortes": 0,
+      "na_batida": 0,
+      "media_plano_s": 1.37
+    },
+    {
+      "ini": 25.54,
+      "fim": 30.3333,
+      "nome": "Assinatura",
+      "energia_lufs": -22.0,
+      "papel": "Revelar a marca e aliviar",
+      "lateral_central_db": -2.9,
+      "cortes": 1,
+      "na_batida": 1,
+      "media_plano_s": 2.3967
+    }
+  ],
+  "pausas": [
+    {
+      "ini": 15.8,
+      "fim": 17.8,
+      "tipo": "Parcial",
+      "imagem": "diferente. e preto",
+      "som": "Grave continua, agudos recuam"
+    },
+    {
+      "ini": 24.17,
+      "fim": 25.54,
+      "tipo": "Quase total na música",
+      "imagem": "Abrir a luneta, cursor e expansão branca",
+      "som": "Voz, clique e whoosh"
+    }
+  ],
+  "batidas": [
+    0.095,
+    0.4897,
+    0.8845,
+    1.2792,
+    1.6739,
+    2.0687,
+    2.4634,
+    2.8582,
+    3.2529,
+    3.6476,
+    4.0424,
+    4.4371,
+    4.8318,
+    5.2266,
+    5.6213,
+    6.0161,
+    6.4108,
+    6.8055,
+    7.2003,
+    7.595,
+    7.9897,
+    8.3845,
+    8.7792,
+    9.1739,
+    9.5687,
+    9.9634,
+    10.3582,
+    10.7529,
+    11.1476,
+    11.5424,
+    11.9371,
+    12.3318,
+    12.7266,
+    13.1213,
+    13.5161,
+    13.9108,
+    14.3055,
+    14.7003,
+    15.095,
+    15.4897,
+    15.8845,
+    16.2792,
+    16.6739,
+    17.0687,
+    17.4634,
+    17.8582,
+    18.2529,
+    18.6476,
+    19.0424,
+    19.4371,
+    19.8318,
+    20.2266,
+    20.6213,
+    21.0161,
+    21.4108,
+    21.8055,
+    22.2003,
+    22.595,
+    22.9897,
+    23.3845,
+    23.7792,
+    24.1739,
+    24.5687,
+    24.9634,
+    25.3582,
+    25.6029,
+    25.9976,
+    26.3924,
+    26.7871,
+    27.1818,
+    27.5766,
+    27.9713,
+    28.3661,
+    28.7608,
+    29.1555,
+    29.5503,
+    29.945
+  ],
+  "cortes": [
+    1.4667,
+    1.5,
+    2.2333,
+    2.7333,
+    3.4,
+    3.8667,
+    4.9,
+    5.4,
+    5.5333,
+    5.6333,
+    5.7667,
+    6.6667,
+    7.0667,
+    7.7333,
+    8.4667,
+    9.2,
+    9.3,
+    9.4,
+    9.5,
+    9.6,
+    9.7,
+    9.8,
+    9.9,
+    10.0,
+    10.8667,
+    11.5667,
+    13.2333,
+    14.0,
+    14.3333,
+    14.4667,
+    14.6,
+    15.7333,
+    16.4333,
+    17.8667,
+    18.7,
+    19.6,
+    20.1333,
+    20.7333,
+    21.3,
+    21.9,
+    22.6667,
+    25.6
+  ],
+  "cortes_na_batida": [
+    5.6333,
+    9.2,
+    9.6,
+    10.0,
+    11.5667,
+    14.3333,
+    17.8667,
+    25.6
+  ],
+  "efeitos": [
+    {
+      "t": 0.0667,
+      "som": "bip_2.wav",
+      "familia": "bip",
+      "dbfs": -15,
+      "movimento": "frase na tela"
+    },
+    {
+      "t": 0.4167,
+      "som": "whoosh_4.wav",
+      "familia": "whoosh",
+      "dbfs": -13,
+      "movimento": "câmera sobe"
+    },
+    {
+      "t": 0.8667,
+      "som": "scan_2.wav",
+      "familia": "scan",
+      "dbfs": -15,
+      "movimento": "câmera freia na mesa"
+    },
+    {
+      "t": 1.4517,
+      "som": "riser_4.wav",
+      "familia": "riser",
+      "dbfs": -13,
+      "movimento": "subida até o corte"
+    },
+    {
+      "t": 1.5067,
+      "som": "sub_1.wav",
+      "familia": "sub",
+      "dbfs": -11,
+      "movimento": "primeira foto"
+    },
+    {
+      "t": 2.2334,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 2.7334,
+      "som": "glitch_1.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 2.7567,
+      "som": "bip_3.wav",
+      "familia": "bip",
+      "dbfs": -17,
+      "movimento": "o 1 aparece"
+    },
+    {
+      "t": 3.4,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 3.4267,
+      "som": "bip_1.wav",
+      "familia": "bip",
+      "dbfs": -17,
+      "movimento": "o % aparece"
+    },
+    {
+      "t": 3.8667,
+      "som": "glitch_2.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 4.9,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 4.9267,
+      "som": "whoosh_1.wav",
+      "familia": "whoosh",
+      "dbfs": -15,
+      "movimento": "riscos passam"
+    },
+    {
+      "t": 5.4,
+      "som": "glitch_1.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 5.5334,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -19,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 5.6334,
+      "som": "glitch_2.wav",
+      "familia": "glitch",
+      "dbfs": -19,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 5.7667,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -19,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 6.6667,
+      "som": "glitch_1.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 7.0667,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 7.1667,
+      "som": "powerup_4.wav",
+      "familia": "powerup",
+      "dbfs": -18,
+      "movimento": "foguete acende"
+    },
+    {
+      "t": 7.7334,
+      "som": "glitch_2.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 7.7667,
+      "som": "whoosh_4.wav",
+      "familia": "whoosh",
+      "dbfs": -16,
+      "movimento": "corte pra Terra"
+    },
+    {
+      "t": 8.4667,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "troca de foto"
+    },
+    {
+      "t": 8.5667,
+      "som": "scan_3.wav",
+      "familia": "scan",
+      "dbfs": -17,
+      "movimento": "Terra cresce"
+    },
+    {
+      "t": 9.2,
+      "som": "camera_2.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.3,
+      "som": "camera_3.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.4,
+      "som": "camera_2.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.5,
+      "som": "camera_3.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.6,
+      "som": "camera_2.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.7,
+      "som": "camera_3.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.8,
+      "som": "camera_2.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 9.9,
+      "som": "camera_3.wav",
+      "familia": "camera",
+      "dbfs": -17,
+      "movimento": "obturador"
+    },
+    {
+      "t": 10.0,
+      "som": "camera_4.wav",
+      "familia": "camera",
+      "dbfs": -16,
+      "movimento": "plateia"
+    },
+    {
+      "t": 10.5667,
+      "som": "texto_sobe_1.wav",
+      "familia": "texto_sobe",
+      "dbfs": -18,
+      "movimento": "\"influenciadores.\""
+    },
+    {
+      "t": 10.8667,
+      "som": "whoosh_3.wav",
+      "familia": "whoosh",
+      "dbfs": -16,
+      "movimento": "clarão"
+    },
+    {
+      "t": 10.8867,
+      "som": "glitch_3.wav",
+      "familia": "glitch",
+      "dbfs": -19,
+      "movimento": "clarão"
+    },
+    {
+      "t": 11.5667,
+      "som": "sub_1.wav",
+      "familia": "sub",
+      "dbfs": -15,
+      "movimento": "cérebro"
+    },
+    {
+      "t": 11.6167,
+      "som": "scan_1.wav",
+      "familia": "scan",
+      "dbfs": -15,
+      "movimento": "varre o cérebro"
+    },
+    {
+      "t": 13.2334,
+      "som": "glitch_1.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "aproxima"
+    },
+    {
+      "t": 13.3167,
+      "som": "whoosh_1.wav",
+      "familia": "whoosh",
+      "dbfs": -17,
+      "movimento": "aproxima"
+    },
+    {
+      "t": 14.0,
+      "som": "powerup_3.wav",
+      "familia": "powerup",
+      "dbfs": -17,
+      "movimento": "cabeça digital liga"
+    },
+    {
+      "t": 14.1667,
+      "som": "digitacao_2.wav",
+      "familia": "digitacao",
+      "dbfs": -25,
+      "movimento": "dados correndo"
+    },
+    {
+      "t": 14.3334,
+      "som": "glitch_2.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de plano"
+    },
+    {
+      "t": 14.4667,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "troca de plano"
+    },
+    {
+      "t": 14.6,
+      "som": "glitch_1.wav",
+      "familia": "glitch",
+      "dbfs": -16,
+      "movimento": "troca de plano"
+    },
+    {
+      "t": 15.6667,
+      "som": "riser_1.wav",
+      "familia": "riser",
+      "dbfs": -16,
+      "movimento": "subida até a palavra"
+    },
+    {
+      "t": 15.7367,
+      "som": "texto_sobe_2.wav",
+      "familia": "texto_sobe",
+      "dbfs": -16,
+      "movimento": "\"diferente.\""
+    },
+    {
+      "t": 17.9267,
+      "som": "whoosh_1.wav",
+      "familia": "whoosh",
+      "dbfs": -16,
+      "movimento": "linha do tempo entra"
+    },
+    {
+      "t": 18.1167,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -17,
+      "movimento": "blocos encaixam"
+    },
+    {
+      "t": 18.3167,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -18,
+      "movimento": "blocos encaixam"
+    },
+    {
+      "t": 18.7367,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "título vazio"
+    },
+    {
+      "t": 19.0167,
+      "som": "digitacao_2.wav",
+      "familia": "digitacao",
+      "dbfs": -24,
+      "movimento": "cursor do texto"
+    },
+    {
+      "t": 19.6267,
+      "som": "whoosh_4.wav",
+      "familia": "whoosh",
+      "dbfs": -18,
+      "movimento": "versões entram"
+    },
+    {
+      "t": 19.8867,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "seleção anda"
+    },
+    {
+      "t": 20.0667,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -16,
+      "movimento": "seleção anda"
+    },
+    {
+      "t": 20.1667,
+      "som": "whoosh_1.wav",
+      "familia": "whoosh",
+      "dbfs": -18,
+      "movimento": "rascunhos"
+    },
+    {
+      "t": 20.3167,
+      "som": "bip_1.wav",
+      "familia": "bip",
+      "dbfs": -19,
+      "movimento": "rascunhos"
+    },
+    {
+      "t": 20.8167,
+      "som": "scan_3.wav",
+      "familia": "scan",
+      "dbfs": -19,
+      "movimento": "barra corre"
+    },
+    {
+      "t": 20.9967,
+      "som": "erro_1.wav",
+      "familia": "erro",
+      "dbfs": -13,
+      "movimento": "exportação trava"
+    },
+    {
+      "t": 21.0167,
+      "som": "erro_3.wav",
+      "familia": "erro",
+      "dbfs": -22,
+      "movimento": "exportação trava, camada do celular"
+    },
+    {
+      "t": 21.3367,
+      "som": "whoosh_4.wav",
+      "familia": "whoosh",
+      "dbfs": -18,
+      "movimento": "agenda"
+    },
+    {
+      "t": 21.5167,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -17,
+      "movimento": "agenda encaixa"
+    },
+    {
+      "t": 21.9367,
+      "som": "glitch_1.wav",
+      "familia": "glitch",
+      "dbfs": -17,
+      "movimento": "relógio"
+    },
+    {
+      "t": 22.2667,
+      "som": "bip_2.wav",
+      "familia": "bip",
+      "dbfs": -19,
+      "movimento": "relógio"
+    },
+    {
+      "t": 22.8467,
+      "som": "powerup_2.wav",
+      "familia": "powerup",
+      "dbfs": -14,
+      "movimento": "botão acende"
+    },
+    {
+      "t": 23.8667,
+      "som": "whoosh_3.wav",
+      "familia": "whoosh",
+      "dbfs": -20,
+      "movimento": "cursor entra"
+    },
+    {
+      "t": 24.9817,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -10,
+      "movimento": "clique no botão"
+    },
+    {
+      "t": 25.2867,
+      "som": "whoosh_2.wav",
+      "familia": "whoosh",
+      "dbfs": -12,
+      "movimento": "botão toma a tela"
+    },
+    {
+      "t": 26.0167,
+      "som": "whoosh_1.wav",
+      "familia": "whoosh",
+      "dbfs": -14,
+      "movimento": "tubo recua"
+    },
+    {
+      "t": 26.5467,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -14,
+      "movimento": "tubo para"
+    },
+    {
+      "t": 26.7067,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -12,
+      "movimento": "parte fina trava"
+    },
+    {
+      "t": 26.9667,
+      "som": "scan_2.wav",
+      "familia": "scan",
+      "dbfs": -17,
+      "movimento": "tripé abre"
+    },
+    {
+      "t": 27.1167,
+      "som": "riser_1.wav",
+      "familia": "riser",
+      "dbfs": -16,
+      "movimento": "subida até a marca"
+    },
+    {
+      "t": 27.1667,
+      "som": "sub_1.wav",
+      "familia": "sub",
+      "dbfs": -12,
+      "movimento": "marca"
+    },
+    {
+      "t": 27.1867,
+      "som": "bip_3.wav",
+      "familia": "bip",
+      "dbfs": -14,
+      "movimento": "marca assenta"
+    },
+    {
+      "t": 28.0067,
+      "som": "powerup_4.wav",
+      "familia": "powerup",
+      "dbfs": -17,
+      "movimento": "brilho na lente"
+    },
+    {
+      "t": 28.6867,
+      "som": "bip_1.wav",
+      "familia": "bip",
+      "dbfs": -19,
+      "movimento": "assinatura"
+    },
+    {
+      "t": 28.8667,
+      "som": "clique_2.wav",
+      "familia": "clique",
+      "dbfs": -18,
+      "movimento": "endereço"
+    }
+  ]
+}

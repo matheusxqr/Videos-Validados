@@ -1,0 +1,863 @@
+[
+{
+"t": 0.62,
+"som": "varredura_suave_1",
+"ganho_db": -14,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 1.2,
+"som": "texto_sobe_1",
+"ganho_db": -17,
+"pan": -0.15,
+"evento": ""
+},
+{
+"t": 1.96,
+"som": "varredura_suave_2",
+"ganho_db": -14,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 2.12,
+"som": "grave_chegada",
+"ganho_db": -13,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 2.42,
+"som": "texto_sobe_2",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": ""
+},
+{
+"t": 2.84,
+"som": "clique_mouse_1",
+"ganho_db": -10,
+"pan": -0.15,
+"evento": ""
+},
+{
+"t": 3.12,
+"som": "selecao_arrasta",
+"ganho_db": -14,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 3.38,
+"som": "clique_mouse_2",
+"ganho_db": -13,
+"pan": 0.2,
+"evento": ""
+},
+{
+"t": 3.68,
+"som": "whoosh_curto",
+"ganho_db": -21,
+"pan": 0.4,
+"evento": "mouse vai embora"
+},
+{
+"t": 3.86,
+"som": "whoosh_grande",
+"ganho_db": -14,
+"pan": 0,
+"evento": "noite sobe"
+},
+{
+"t": 4.2,
+"som": "grave_chegada",
+"ganho_db": -15,
+"pan": 0,
+"evento": "video pousa"
+},
+{
+"t": 5.5,
+"som": "janela_abre",
+"ganho_db": -13,
+"pan": 0,
+"evento": "janela do editor"
+},
+{
+"t": 5.86,
+"som": "cartao_1",
+"ganho_db": -17,
+"pan": 0,
+"evento": "janela assenta"
+},
+{
+"t": 6.7,
+"som": "brilho_1",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": "video ganha cor"
+},
+{
+"t": 7.2,
+"som": "mensagem_chega",
+"ganho_db": -13,
+"pan": 0,
+"evento": "alerta desce"
+},
+{
+"t": 8.27,
+"som": "clique_mouse_1",
+"ganho_db": -9,
+"pan": 0.2,
+"evento": "clica em chamar"
+},
+{
+"t": 8.5,
+"som": "varredura_suave_1",
+"ganho_db": -14,
+"pan": 0.1,
+"evento": "editor sai"
+},
+{
+"t": 8.84,
+"som": "cartao_2",
+"ganho_db": -15,
+"pan": 0,
+"evento": "orcamento entra"
+},
+{
+"t": 8.98,
+"som": "tique_contador",
+"ganho_db": -24.0,
+"pan": 0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.053,
+"som": "tique_contador",
+"ganho_db": -23.65,
+"pan": -0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.126,
+"som": "tique_contador",
+"ganho_db": -23.3,
+"pan": 0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.199,
+"som": "tique_contador",
+"ganho_db": -22.95,
+"pan": -0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.272,
+"som": "tique_contador",
+"ganho_db": -22.6,
+"pan": 0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.345,
+"som": "tique_contador",
+"ganho_db": -22.25,
+"pan": -0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.418,
+"som": "tique_contador",
+"ganho_db": -21.9,
+"pan": 0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.491,
+"som": "tique_contador",
+"ganho_db": -21.55,
+"pan": -0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.564,
+"som": "tique_contador",
+"ganho_db": -21.2,
+"pan": 0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.637,
+"som": "tique_contador",
+"ganho_db": -20.85,
+"pan": -0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.71,
+"som": "tique_contador",
+"ganho_db": -20.5,
+"pan": 0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.783,
+"som": "tique_contador",
+"ganho_db": -20.15,
+"pan": -0.15,
+"evento": "digitos rolando"
+},
+{
+"t": 9.94,
+"som": "tecla_1",
+"ganho_db": -13,
+"pan": -0.2,
+"evento": "letra trava"
+},
+{
+"t": 10.04,
+"som": "tecla_2",
+"ganho_db": -13,
+"pan": -0.05000000000000002,
+"evento": "letra trava"
+},
+{
+"t": 10.14,
+"som": "tecla_3",
+"ganho_db": -13,
+"pan": 0.09999999999999998,
+"evento": "letra trava"
+},
+{
+"t": 10.26,
+"som": "cadeado_fecha",
+"ganho_db": -8,
+"pan": 0.15,
+"evento": "caro"
+},
+{
+"t": 10.26,
+"som": "sub_drop",
+"ganho_db": -13,
+"pan": 0,
+"evento": "caro"
+},
+{
+"t": 10.6,
+"som": "varredura_suave_2",
+"ganho_db": -13,
+"pan": 0,
+"evento": "troca pro calendario"
+},
+{
+"t": 11.0,
+"som": "pop_suave_3",
+"ganho_db": -13,
+"pan": 0.1,
+"evento": "prazo escorrega"
+},
+{
+"t": 11.5,
+"som": "pop_suave_2",
+"ganho_db": -13,
+"pan": 0.1,
+"evento": "prazo escorrega"
+},
+{
+"t": 12.0,
+"som": "pop_suave_1",
+"ganho_db": -13,
+"pan": 0.1,
+"evento": "prazo escorrega"
+},
+{
+"t": 12.49,
+"som": "pop_grave",
+"ganho_db": -9,
+"pan": 0.1,
+"evento": "fora do prazo"
+},
+{
+"t": 13.24,
+"som": "notificacao_macia",
+"ganho_db": -13,
+"pan": -0.2,
+"evento": "notificacao cai"
+},
+{
+"t": 13.48,
+"som": "mensagem_chega",
+"ganho_db": -12,
+"pan": 0.2,
+"evento": "notificacao cai"
+},
+{
+"t": 13.73,
+"som": "notificacao_macia",
+"ganho_db": -11,
+"pan": 0,
+"evento": "notificacao cai"
+},
+{
+"t": 14.92,
+"som": "riser_curto",
+"ganho_db": -17,
+"pan": 0,
+"evento": "sobe pra virada"
+},
+{
+"t": 15.12,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0,
+"evento": "cortina de luz"
+},
+{
+"t": 15.24,
+"som": "impacto_revelar",
+"ganho_db": -10,
+"pan": 0,
+"evento": "acabaram"
+},
+{
+"t": 16.86,
+"som": "swipe_vertical",
+"ganho_db": -15,
+"pan": 0,
+"evento": "vitrine sobe"
+},
+{
+"t": 17.95,
+"som": "slide_ui",
+"ganho_db": -11,
+"pan": 0.25,
+"evento": "vitrine gira"
+},
+{
+"t": 18.02,
+"som": "cartao_1",
+"ganho_db": -14,
+"pan": 0.1,
+"evento": "encaixa"
+},
+{
+"t": 18.76,
+"som": "whoosh_macio",
+"ganho_db": -18,
+"pan": 0,
+"evento": "sai a vitrine"
+},
+{
+"t": 19.86,
+"som": "slide_ui",
+"ganho_db": -16,
+"pan": 0,
+"evento": "cartao desce"
+},
+{
+"t": 20.18,
+"som": "pilula_encaixa",
+"ganho_db": -10,
+"pan": 0,
+"evento": "cartao no bolso"
+},
+{
+"t": 20.18,
+"som": "cartao_2",
+"ganho_db": -13,
+"pan": 0,
+"evento": "cartao no bolso"
+},
+{
+"t": 20.88,
+"som": "whoosh_curto",
+"ganho_db": -19,
+"pan": -0.1,
+"evento": "atividade entra"
+},
+{
+"t": 21.3,
+"som": "tick_1",
+"ganho_db": -15,
+"pan": -0.3,
+"evento": "edicao ok"
+},
+{
+"t": 21.64,
+"som": "tick_3",
+"ganho_db": -14,
+"pan": 0,
+"evento": "revisao ok"
+},
+{
+"t": 21.94,
+"som": "ding_sucesso",
+"ganho_db": -12,
+"pan": 0.25,
+"evento": "entregue"
+},
+{
+"t": 22.62,
+"som": "whoosh_reverso",
+"ganho_db": -14,
+"pan": 0,
+"evento": "icone vira a tela"
+},
+{
+"t": 22.92,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.2,
+"evento": "numero sobe"
+},
+{
+"t": 22.962,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": -0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.006,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.052,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": -0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.102,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.155,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": -0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.213,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.277,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": -0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.35,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.436,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": -0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.549,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.2,
+"evento": "numero sobe"
+},
+{
+"t": 23.72,
+"som": "contador_fim",
+"ganho_db": -12,
+"pan": 0,
+"evento": "trava em 50"
+},
+{
+"t": 24.42,
+"som": "tick_4",
+"ganho_db": -19.0,
+"pan": -0.4,
+"evento": "onda acende"
+},
+{
+"t": 24.475,
+"som": "tick_2",
+"ganho_db": -18.6,
+"pan": -0.24000000000000002,
+"evento": "onda acende"
+},
+{
+"t": 24.53,
+"som": "tick_4",
+"ganho_db": -18.2,
+"pan": -0.08000000000000002,
+"evento": "onda acende"
+},
+{
+"t": 24.585,
+"som": "tick_2",
+"ganho_db": -17.8,
+"pan": 0.07999999999999996,
+"evento": "onda acende"
+},
+{
+"t": 24.64,
+"som": "tick_4",
+"ganho_db": -17.4,
+"pan": 0.24,
+"evento": "onda acende"
+},
+{
+"t": 24.695,
+"som": "tick_2",
+"ganho_db": -17.0,
+"pan": 0.4,
+"evento": "onda acende"
+},
+{
+"t": 25.38,
+"som": "swipe_vertical",
+"ganho_db": -10,
+"pan": 0,
+"evento": "chicote"
+},
+{
+"t": 25.95,
+"som": "whoosh_macio",
+"ganho_db": -13,
+"pan": 0,
+"evento": "camera recua"
+},
+{
+"t": 26.46,
+"som": "sub_drop",
+"ganho_db": -13,
+"pan": 0,
+"evento": "parede completa"
+},
+{
+"t": 27.62,
+"som": "swipe_vertical",
+"ganho_db": -11,
+"pan": 0.1,
+"evento": "chicote"
+},
+{
+"t": 27.98,
+"som": "tick_2",
+"ganho_db": -20.0,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.011,
+"som": "tick_2",
+"ganho_db": -19.5,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.079,
+"som": "tick_2",
+"ganho_db": -19.0,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.178,
+"som": "tick_2",
+"ganho_db": -18.5,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.302,
+"som": "tick_2",
+"ganho_db": -18.0,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.451,
+"som": "tick_2",
+"ganho_db": -17.5,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.622,
+"som": "tick_2",
+"ganho_db": -17.0,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 28.815,
+"som": "tick_2",
+"ganho_db": -16.5,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 29.028,
+"som": "tick_2",
+"ganho_db": -16.0,
+"pan": 0,
+"evento": "seletor gira"
+},
+{
+"t": 29.35,
+"som": "toggle_on",
+"ganho_db": -9,
+"pan": 0.1,
+"evento": "estilo escolhido"
+},
+{
+"t": 31.06,
+"som": "whoosh_grande",
+"ganho_db": -13,
+"pan": 0,
+"evento": "folha desce"
+},
+{
+"t": 31.2,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": -0.35,
+"evento": "ancora"
+},
+{
+"t": 31.33,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": -0.26,
+"evento": "ancora"
+},
+{
+"t": 31.35,
+"som": "risco_traco",
+"ganho_db": -14,
+"pan": -0.2,
+"evento": "desenha"
+},
+{
+"t": 31.46,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": -0.16999999999999998,
+"evento": "ancora"
+},
+{
+"t": 31.59,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": -0.07999999999999996,
+"evento": "ancora"
+},
+{
+"t": 31.72,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": 0.010000000000000009,
+"evento": "ancora"
+},
+{
+"t": 31.8,
+"som": "risco_traco",
+"ganho_db": -16,
+"pan": 0.2,
+"evento": "desenha"
+},
+{
+"t": 31.85,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": 0.09999999999999998,
+"evento": "ancora"
+},
+{
+"t": 31.98,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": 0.19000000000000006,
+"evento": "ancora"
+},
+{
+"t": 32.11,
+"som": "tick_3",
+"ganho_db": -23,
+"pan": 0.28,
+"evento": "ancora"
+},
+{
+"t": 33.05,
+"som": "brilho_2",
+"ganho_db": -13,
+"pan": 0,
+"evento": "ganha cor"
+},
+{
+"t": 33.86,
+"som": "whoosh_macio",
+"ganho_db": -12,
+"pan": 0,
+"evento": "tudo sobe"
+},
+{
+"t": 34.76,
+"som": "grave_chegada",
+"ganho_db": -6,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 34.9,
+"som": "brilho_1",
+"ganho_db": -19,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 36.5,
+"som": "texto_sobe_1",
+"ganho_db": -17,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 36.78,
+"som": "texto_sobe_2",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": ""
+},
+{
+"t": 37.0,
+"som": "clique_mouse_1",
+"ganho_db": -11,
+"pan": -0.25,
+"evento": ""
+},
+{
+"t": 37.44,
+"som": "selecao_arrasta",
+"ganho_db": -13,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 37.88,
+"som": "clique_mouse_2",
+"ganho_db": -13,
+"pan": 0.25,
+"evento": ""
+},
+{
+"t": 38.2,
+"som": "whoosh_curto",
+"ganho_db": -21,
+"pan": 0.4,
+"evento": "mouse vai embora"
+},
+{
+"t": 38.68,
+"som": "varredura_suave_1",
+"ganho_db": -13,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 38.98,
+"som": "pilula_encaixa",
+"ganho_db": -12,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 39.2,
+"som": "texto_sobe_1",
+"ganho_db": -18,
+"pan": -0.1,
+"evento": ""
+},
+{
+"t": 40.22,
+"som": "clique_mouse_1",
+"ganho_db": -9,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 40.3,
+"som": "enviar",
+"ganho_db": -17,
+"pan": 0.15,
+"evento": ""
+},
+{
+"t": 40.68,
+"som": "texto_sobe_2",
+"ganho_db": -19,
+"pan": 0,
+"evento": ""
+},
+{
+"t": 41.42,
+"som": "clique_mouse_2",
+"ganho_db": -10,
+"pan": 0.15,
+"evento": ""
+},
+{
+"t": 41.5,
+"som": "risco_traco",
+"ganho_db": -20,
+"pan": 0.1,
+"evento": ""
+},
+{
+"t": 41.8,
+"som": "whoosh_curto",
+"ganho_db": -20,
+"pan": 0.4,
+"evento": "mouse vai embora"
+},
+{
+"t": 42.1,
+"som": "swipe_vertical",
+"ganho_db": -14,
+"pan": 0,
+"evento": "chamada sobe"
+},
+{
+"t": 42.32,
+"som": "impacto_revelar",
+"ganho_db": -14,
+"pan": 0,
+"evento": "icone chega"
+},
+{
+"t": 42.7,
+"som": "brilho_2",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": "nome"
+}
+]

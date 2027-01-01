@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>O segredo da vida</title>
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="raiz" data-composition-id="main" data-start="0" data-duration="22.9" data-fps="30" data-width="1080" data-height="1920">
+
+  <!-- borrão das trocas verticais: um feGaussianBlur por cena, só no eixo y (mistura em luz linear, como no original) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <filter id="borra01" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra02" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra03" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra04" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra06" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra07" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra09" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <filter id="borra10" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/></filter>
+    <!-- 12 e 13: a luz verde fica atrás e não passa pelo borrão. A cena borrada vira branco transparente ("claro") e tapa a luz de trás o quanto taparia em luz linear -->
+    <filter id="borra12" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/>
+      <feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .2126 .7152 .0722 0 0" result="claro"/>
+      <feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="linear" slope="0"/><feFuncG type="linear" slope="0"/><feFuncB type="linear" slope="0"/><feFuncA type="table" tableValues="0 .232 .41 .532 .614 .67 .711 .741 .764 .781 .796"/></feComponentTransfer>
+      <feMerge color-interpolation-filters="sRGB"><feMergeNode/><feMergeNode in="claro"/></feMerge></filter>
+    <filter id="borra13" x="0" y="-40%" width="100%" height="180%"><feGaussianBlur stdDeviation="0 0"/>
+      <feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .2126 .7152 .0722 0 0" result="claro"/>
+      <feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="linear" slope="0"/><feFuncG type="linear" slope="0"/><feFuncB type="linear" slope="0"/><feFuncA type="table" tableValues="0 .232 .41 .532 .614 .67 .711 .741 .764 .781 .796"/></feComponentTransfer>
+      <feMerge color-interpolation-filters="sRGB"><feMergeNode/><feMergeNode in="claro"/></feMerge></filter>
+  </defs></svg>
+
+  <!-- 01 · segredo -->
+  <section id="c01" class="clip cena claro" data-start="0" data-duration="1.5" data-track-index="1">
+    <div class="palco">
+      <div class="topo"><span>Mario Sergio Cortella</span><span>O segredo da vida</span><span>01</span></div>
+      <div id="c01-circulo" class="circulo verde" style="--x:540;--y:1289;--r:430"></div>
+      <div id="c01-cortella" class="cortella" data-serie="a"></div>
+      <div class="linha leve" style="--y:316.3;--s:97.4"><b class="p" data-q="-9">Sabe</b><b class="p" data-q="7.33">qual</b><b class="p" data-q="11.48">que</b><b class="p" data-q="13.26">é</b><b class="p" data-q="14.46">o</b></div>
+      <div class="linha forte" style="--y:568.0;--s:263.9"><b class="p" data-q="17.47">segredo</b></div>
+      <div class="linha leve" style="--y:695.6;--s:97.4"><b class="p" data-q="26.47">da</b><b class="p" data-q="31.29">vida?</b></div>
+    </div>
+  </section>
+
+  <!-- 02 · vaca -->
+  <section id="c02" class="clip cena verdao" data-start="1.5" data-duration="2.1" data-track-index="2">
+    <div class="palco">
+      <div id="c02-circulo" class="circulo branco" style="--x:540;--y:1298.5;--r:470"></div>
+      <div id="c02-sombra" class="sombra"></div>
+      <img id="c02-vaca" class="foto" src="assets/img/vaca.png" style="left:-19.679px;top:890.298px;width:1086.358px;height:827.403px">
+      <div class="linha forte" style="--y:530.4;--s:401"><b class="p" data-q="46.83">Vaca</b></div>
+      <div class="linha leve mista" style="--y:700.7;--s:129;--m:1.17"><b class="p" data-q="71.52">não</b><b class="p" data-q="79.32">dá</b><b class="p pesada riscada" data-q="84.69">leite.<i id="c02-risco" class="risco"></i></b></div>
+    </div>
+  </section>
+
+  <!-- 03 · ordenha -->
+  <section id="c03" class="clip cena preto" data-start="3.6" data-duration="1.1333" data-track-index="1">
+    <div class="palco">
+      <div id="c03-zoom" class="camada">
+        <img id="c03-foto" class="foto" src="assets/img/ordenha.png" style="left:-40px;top:-40px;width:1160px;height:2000px">
+        <svg id="c03-fio" class="camada" viewBox="0 0 1080 1920" style="overflow:visible"><defs><linearGradient id="tinta-fio" x1="0" y1="1508" x2="0" y2="1920" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="rgb(248,245,248)"/><stop offset=".35" stop-color="rgb(243,242,244)"/><stop offset=".6" stop-color="rgb(231,232,231)"/><stop offset="1" stop-color="rgb(233,235,232)"/></linearGradient></defs>
+          <path d="M 537 1508 L 546.7 1508 L 545.3 1600 L 543.1 1660 L 541.4 1750 L 540.4 1840 L 539.6 1960 L 532.7 1960 L 533.3 1840 L 534 1750 L 535.6 1660 L 536 1600 Z" fill="url(#tinta-fio)"/></svg>
+      </div>
+      <div class="camada corta"><div id="c03-leite"></div></div>
+      <div class="linha leve" style="--y:280.4;--s:105.1"><b class="p" data-q="109.77">Cê</b><b class="p" data-q="115.79">tem</b><b class="p" data-q="121.19">que</b></div>
+      <div class="linha forte brilho" style="--y:583.8;--s:342.8"><b class="p" data-q="126.68" data-de="-260" data-b="26">tirar.</b></div>
+    </div>
+  </section>
+
+  <!-- 04 · multidão -->
+  <section id="c04" class="clip cena preto" data-start="4.7333" data-duration="2.3667" data-track-index="2">
+    <div class="palco">
+      <div id="c04-zoom" class="camada">
+        <img id="c04-fundo" class="foto" src="assets/img/multidao-fundo.png" style="left:-40px;top:-40px;width:1160px;height:2000px">
+        <img id="c04-frente" class="foto" src="assets/img/multidao-frente.png" style="left:101.686px;top:866.675px;width:888.627px;height:1134.322px">
+      </div>
+      <div id="c04-escurece" class="camada"></div>
+      <div id="c04-acima"></div>
+      <div class="linha leve" style="--y:267.1;--s:98.6"><b class="p" data-q="143.64">Tem</b><b class="p" data-q="147.05">um</b></div>
+      <div class="linha forte" style="--y:484.8;--s:230.5"><b class="p" data-q="150.64">monte</b><b class="p" data-q="156.63">de</b></div>
+      <div class="linha forte verde" style="--y:720.9;--s:230.5"><b class="p" data-q="161.41">gente</b></div>
+      <div class="linha leve" style="--y:835.8;--s:93.1"><b class="p" data-q="169.05">que</b><b class="p" data-q="172.95">acha</b><b class="p" data-q="177.58">que</b></div>
+      <div class="linha leve" style="--y:929.6;--s:93.1"><b class="p" data-q="182.43">vaca</b><b class="p" data-q="192.05">dá</b><b class="p" data-q="195.7">leite</b></div>
+    </div>
+  </section>
+
+  <!-- 05 · balde -->
+  <section id="c05" class="clip cena claro" data-start="7.1" data-duration="0.9333" data-track-index="1">
+    <div class="palco">
+      <div class="topo"><span>Mario Sergio Cortella</span><span>O segredo da vida</span><span>05</span></div>
+      <div id="c05-sombra" class="sombra"></div>
+      <img id="c05-balde" class="foto" src="assets/img/balde.png" style="left:81.272px;top:936.289px;width:840.455px;height:802.421px">
+      <div class="linha leve" style="--y:405.8;--s:121.5"><b class="p" data-q="214.49">e</b><b class="p" data-q="217.52">ela</b></div>
+      <div class="linha forte" style="--y:677.1;--s:290.7"><b class="p" data-q="222.31">não</b><b class="p" data-q="227.72">dá.</b></div>
+    </div>
+  </section>
+
+  <!-- 06 · relógio -->
+  <section id="c06" class="clip cena preto" data-start="8.0333" data-duration="2.7667" data-track-index="2">
+    <div class="palco">
+      <div id="c06-circulo" class="circulo verde" style="--x:540;--y:1298;--r:498.7"></div>
+      <div id="c06-corpo" class="camada">
+        <img id="c06-relogio" class="foto" src="assets/img/relogio.png" style="left:207.276px;top:863.059px;width:669.448px;height:864.883px">
+        <svg id="c06-ponteiros" class="camada" viewBox="0 0 1080 1920" fill="none" stroke="rgb(6,6,8)" stroke-linecap="round">
+          <line id="c06-hora" x1="539.5" y1="1393" x2="539.5" y2="1252" stroke-width="22"/>
+          <line id="c06-minuto" x1="539.5" y1="1398" x2="539.5" y2="1189" stroke-width="12.5"/>
+          <circle id="c06-eixo" cx="539.5" cy="1366" r="17" fill="rgb(6,6,8)" stroke="none"/>
+        </svg>
+      </div>
+      <div class="linha leve" style="--y:251.2;--s:93.1"><b class="p" data-q="242.74">Pra</b><b class="p" data-q="248.11">ter</b><b class="p" data-q="252.92">leite,</b></div>
+      <div class="linha leve" style="--y:340.9;--s:93.1"><b class="p" data-q="260.07">cê</b><b class="p" data-q="264.3">tem</b><b class="p" data-q="267.9">que</b><b class="p" data-q="270.33">levantar</b></div>
+      <div class="linha forte" style="--y:510.5;--s:186.5"><b class="p" data-q="284.64">três</b><b class="p" data-q="291.86">e</b><b class="p" data-q="294.26">meia</b></div>
+      <div class="linha forte verde" style="--y:692.9;--s:186.5"><b class="p" data-q="299.66">da</b><b class="p" data-q="302.67">manhã,</b></div>
+    </div>
+  </section>
+
+  <!-- 07 · curral -->
+  <section id="c07" class="clip cena verdao" data-start="10.8" data-duration="1.3" data-track-index="1">
+    <div class="palco">
+      <div id="c07-circulo" class="circulo branco" style="--x:539.6;--y:1130.1;--r:389.3"></div>
+      <div id="c07-curral">
+        <svg id="c07-porta-e" class="porta" viewBox="0 0 520 560"><rect x="0" y="0" width="40" height="560" rx="5"/><rect x="481.5" y="3" width="38" height="560" rx="5"/><rect x="20" y="27" width="480" height="45.5"/><rect x="20" y="136" width="480" height="43.5"/><rect x="20" y="239.5" width="480" height="45"/><rect x="20" y="345" width="480" height="44"/><rect x="20" y="442" width="480" height="45"/><path d="M 40 72 L 96 72 L 501 471 L 445 471 Z"/></svg>
+        <svg id="c07-porta-d" class="porta" viewBox="0 0 520 560"><g transform="matrix(-1 0 0 1 520 0)"><rect x="0" y="0" width="40" height="560" rx="5"/><rect x="481.5" y="3" width="38" height="560" rx="5"/><rect x="20" y="27" width="480" height="45.5"/><rect x="20" y="136" width="480" height="43.5"/><rect x="20" y="239.5" width="480" height="45"/><rect x="20" y="345" width="480" height="44"/><rect x="20" y="442" width="480" height="45"/><path d="M 40 72 L 96 72 L 501 471 L 445 471 Z"/></g></svg>
+      </div>
+      <div id="c07-chao"></div>
+      <div class="linha leve" style="--y:335.8;--s:121.5"><b class="p" id="c07-entrar" data-q="325.75">entrar</b><b class="p" id="c07-num" data-q="-9">num</b></div>
+      <div class="linha forte branca" style="--y:632.0;--s:321.8"><b class="p" data-q="343.53">curral,</b></div>
+    </div>
+  </section>
+
+  <!-- 08 · corda e nó -->
+  <section id="c08" class="clip cena claro" data-start="12.1" data-duration="1.1" data-track-index="2">
+    <div class="palco">
+      <div class="topo"><span>Mario Sergio Cortella</span><span>O segredo da vida</span><span>08</span></div>
+      <div id="c08-circulo" class="circulo verde" style="--x:540;--y:1239;--r:300"></div>
+      <div id="c08-corda-e" class="corda" style="left:-60px;top:1192.4px;width:600px;height:107.2px;background-size:1107.3px 107.2px;background-position:90.7px 0"></div>
+      <div id="c08-corda-d" class="corda" style="left:540px;top:1192.4px;width:600px;height:107.2px;background-size:1107.3px 107.2px;background-position:90.7px 0;transform:scaleX(-1)"></div>
+      <img id="c08-no" class="foto" src="assets/img/no.png" style="left:150px;top:1079px;width:780px;height:310px">
+      <div class="linha forte" style="--y:548.7;--s:251.8"><b class="p" data-q="364.54">amarrar</b></div>
+      <div class="linha leve" style="--y:688.7;--s:121.5"><b class="p" data-q="383.12">a</b><b class="p" data-q="386.09">vaca,</b></div>
+    </div>
+  </section>
+
+  <!-- 09 · pernas -->
+  <section id="c09" class="clip cena claro" data-start="13.2" data-duration="1.8333" data-track-index="1">
+    <div class="palco">
+      <div class="topo"><span>Mario Sergio Cortella</span><span>O segredo da vida</span><span>09</span></div>
+      <div id="c09-verde"></div>
+      <div id="c09-cinza"><img id="c09-pernas" class="foto" src="assets/img/pernas.png" style="left:50.985px;top:-17.017px;width:558.029px;height:997.034px"></div>
+      <div id="c09-corda-1" class="corda" style="left:-60px;top:799px;width:1200px;height:86px;background-size:810px 86px"></div>
+      <div id="c09-corda-2" class="corda" style="left:-60px;top:1739px;width:1200px;height:86px;background-size:810px 86px"></div>
+      <div class="linha leve" style="--y:297.0;--s:105.1"><b class="p" data-q="398.07">amarrar</b><b class="p" data-q="413.03">as</b></div>
+      <div class="linha forte" style="--y:550.0;--s:291.3"><b class="p" data-q="420.29">pernas</b></div>
+      <div class="linha leve" style="--y:666.9;--s:105.1"><b class="p" data-q="426.84">da</b><b class="p" data-q="431.65">vaca,</b></div>
+    </div>
+  </section>
+
+  <!-- 10 · bota na lama -->
+  <section id="c10" class="clip cena preto" data-start="15.0333" data-duration="1.9" data-track-index="2">
+    <div class="palco">
+      <div id="c10-tremor" class="camada">
+        <img id="c10-bota" class="foto" src="assets/img/bota.png" style="left:-90px;top:-90px;width:1260px;height:2100px">
+        <div id="c10-pingos"></div>
+      </div>
+      <div class="linha leve" style="--y:260.9;--s:97.4"><b class="p" data-q="452.72">entrar</b><b class="p" data-q="465.58">no</b></div>
+      <div class="linha leve" style="--y:350.8;--s:97.4"><b class="p" data-q="469.2">meio</b><b class="p" data-q="474.6">daquela</b></div>
+      <div class="linha forte brilho" style="--y:635.5;--s:330.8"><b class="p" data-q="485.27">bosta</b></div>
+      <div class="linha leve" style="--y:751.4;--s:97.4"><b class="p" data-q="498.55">toda,</b></div>
+    </div>
+  </section>
+
+  <!-- 11 · banquinho -->
+  <section id="c11" class="clip cena claro" data-start="16.9333" data-duration="1.4" data-track-index="1">
+    <div class="palco">
+      <div class="topo"><span>Mario Sergio Cortella</span><span>O segredo da vida</span><span>11</span></div>
+      <div id="c11-circulo" class="circulo verde" style="--x:720;--y:1228;--r:360"></div>
+      <div id="c11-cortella" class="cortella" data-serie="b"></div>
+      <div id="c11-sombra" class="sombra"><i></i></div>
+      <div id="c11-queda" class="camada"><img id="c11-banco" class="foto" src="assets/img/banquinho.png" style="left:-8.954px;top:1351.082px;width:524.008px;height:451.737px"></div>
+      <div class="linha leve" style="--y:337.7;--s:113.4"><b class="p" id="c11-sentar" data-q="509.26">sentar</b><b class="p" data-q="523.74">num</b></div>
+      <div class="linha forte" style="--y:535.5;--s:208.9"><b class="p" data-q="528.53">banquinho.</b></div>
+    </div>
+  </section>
+
+  <!-- 12 · copo vazio -->
+  <section id="c12" class="clip cena preto" data-start="18.3333" data-duration="1.1" data-track-index="2">
+    <canvas id="c12-luz-fora" class="camada" width="1080" height="1920"></canvas>
+    <div class="palco">
+      <canvas id="c12-luz" class="camada" width="1080" height="1920"></canvas>
+      <img id="c12-copo" class="foto copo" src="assets/img/copo.png">
+      <img id="c12-copo-vao" class="foto copo" src="assets/img/copo-vao.png">
+      <div class="linha leve" style="--y:293.2;--s:113.1"><b class="p" data-q="551.98">Senão,</b></div>
+      <div class="linha forte" style="--y:510.4;--s:250.4"><b class="p" data-q="559.25">não</b><b class="p" data-q="564.05">tem</b></div>
+      <div class="linha forte" style="--y:740.1;--s:250.8"><b class="p" data-q="568.25">leite.</b></div>
+    </div>
+  </section>
+
+  <!-- 13 · copo enche -->
+  <section id="c13" class="clip cena preto" data-start="19.4333" data-duration="1.9" data-track-index="1">
+    <canvas id="c13-luz-fora" class="camada" width="1080" height="1920"></canvas>
+    <div class="palco">
+      <canvas id="c13-luz" class="camada" width="1080" height="1920"></canvas>
+      <svg id="c13-leite" class="camada" viewBox="0 0 1080 1920">
+        <defs><clipPath id="c13-dentro"><rect x="330" y="690" width="415" height="1099.3" rx="21"/></clipPath></defs>
+        <g clip-path="url(#c13-dentro)"><path id="c13-onda" fill="rgb(198,202,196)"/></g>
+        <rect id="c13-jorro" x="528.6" y="701.5" width="25.9" height="0" fill="rgb(249,251,250)"/>
+      </svg>
+      <img id="c13-copo" class="foto copo" src="assets/img/copo.png">
+      <img id="c13-copo-vao" class="foto copo" src="assets/img/copo-vao.png">
+      <div class="linha forte" style="--y:465.5;--s:330.8"><b class="p" data-q="585.26">Vaca</b></div>
+      <div class="linha leve mista" style="--y:625.2;--s:120.9;--m:1.2475"><b class="p" data-q="607.91">não</b><b class="p" data-q="617.52">dá</b><b class="p pesada verde" data-q="624.56">leite.</b></div>
+    </div>
+  </section>
+
+  <!-- 14 · final -->
+  <section id="c14" class="clip cena claro" data-start="21.3333" data-duration="1.5667" data-track-index="2">
+    <div class="palco">
+      <div class="topo"><span>Mario Sergio Cortella</span><span>O segredo da vida</span><span>13</span></div>
+      <div id="c14-circulo" class="circulo verde" style="--x:540;--y:1289;--r:430"></div>
+      <div id="c14-cortella" class="cortella" data-serie="c"></div>
+      <div class="linha forte" style="--y:482.9;--s:302.3"><b class="p" data-q="-9">Vaca</b></div>
+      <div class="linha leve mista" style="--y:635.8;--s:113.4;--m:1.25"><b class="p" data-q="-9">não</b><b class="p" data-q="-9">dá</b><b class="p pesada riscada" data-q="-9">leite.<i id="c14-risco" class="risco verde"></i></b></div>
+    </div>
+  </section>
+
+</div>
+<script src="assets/copo-vao.js"></script>
+<script src="edicao.js"></script>
+</body>
+</html>

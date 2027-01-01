@@ -1,0 +1,1209 @@
+{
+ "largura": 1080,
+ "altura": 1920,
+ "livre": {
+  "x0": 65,
+  "x1": 1015,
+  "y0": 269,
+  "y1": 1248
+ },
+ "layouts": [
+  {
+   "n": 1,
+   "nome": "Frase central",
+   "uso": "gancho, virada",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "Criativos",
+     "x": 540,
+     "y": 650,
+     "px": 148,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 564
+    },
+    {
+     "k": "txt",
+     "s": "que escalam",
+     "x": 540,
+     "y": 807,
+     "px": 148,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 807
+    },
+    {
+     "k": "txt",
+     "s": "de verdade?",
+     "x": 540,
+     "y": 964,
+     "px": 148,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 789
+    }
+   ],
+   "notas": [
+    "Título 148 px, peso 600, entrelinha 1,06",
+    "Tracking -0,028 em",
+    "Bases em 650, 807 e 964",
+    "Centro óptico em y 758 (meio da área livre)",
+    "3 linhas no máximo, nada mais na tela"
+   ]
+  },
+  {
+   "n": 2,
+   "nome": "Sobrelinha + título + objeto",
+   "uso": "apresentar o serviço",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "Edição de vídeo",
+     "x": 540,
+     "y": 370,
+     "px": 46,
+     "cor": "#A95821",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 319
+    },
+    {
+     "k": "txt",
+     "s": "Alto nível.",
+     "x": 540,
+     "y": 512,
+     "px": 148,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 612
+    },
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 620,
+     "w": 936,
+     "h": 526,
+     "r": 78,
+     "cor": "#E3D3C0",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 146.88,
+     "y": 672.6,
+     "w": 318.24,
+     "h": 18.41,
+     "r": 99,
+     "cor": "#CDB597",
+     "a": 1
+    },
+    {
+     "k": "tri",
+     "x": 540.0,
+     "y": 883.0,
+     "l": 68.38,
+     "cor": "#2B180A"
+    }
+   ],
+   "notas": [
+    "Sobrelinha 46 px, cobre, base 370",
+    "Título 148 px, base 512",
+    "Objeto 936x526 (16:9), x 72, y 620, raio 78",
+    "Distância título-objeto: 108 px",
+    "Objeto entra 0,15 s depois do título"
+   ]
+  },
+  {
+   "n": 3,
+   "nome": "Dois tons",
+   "uso": "problema: apagado x forte",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "Caro.",
+     "x": 72,
+     "y": 610,
+     "px": 176,
+     "cor": "#7A6A5E",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 0.55,
+     "larg": 406
+    },
+    {
+     "k": "txt",
+     "s": "Atrasado.",
+     "x": 72,
+     "y": 800,
+     "px": 176,
+     "cor": "#7A6A5E",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 0.55,
+     "larg": 723
+    },
+    {
+     "k": "txt",
+     "s": "Acabou.",
+     "x": 72,
+     "y": 990,
+     "px": 176,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 627
+    }
+   ],
+   "notas": [
+    "176 px, alinhado à esquerda em x 72",
+    "Bases 610, 800 e 990 (passo 190)",
+    "Frases já ditas caem pra 55% de opacidade",
+    "Só 1 linha forte por vez"
+   ]
+  },
+  {
+   "n": 4,
+   "nome": "Título + celular sangrando",
+   "uso": "mostrar o vídeo pronto",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "Pra escalar",
+     "x": 540,
+     "y": 390,
+     "px": 124,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 587
+    },
+    {
+     "k": "txt",
+     "s": "o seu negócio.",
+     "x": 540,
+     "y": 524,
+     "px": 124,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 763
+    },
+    {
+     "k": "ret",
+     "x": 220,
+     "y": 640,
+     "w": 640,
+     "h": 1390,
+     "r": 104,
+     "cor": "#2B180A",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 238,
+     "y": 658,
+     "w": 604,
+     "h": 1354,
+     "r": 88,
+     "cor": "#E3D3C0",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 450,
+     "y": 686,
+     "w": 180,
+     "h": 52,
+     "r": 26,
+     "cor": "#2B180A",
+     "a": 1
+    },
+    {
+     "k": "tri",
+     "x": 540,
+     "y": 1130,
+     "l": 92,
+     "cor": "#2B180A"
+    }
+   ],
+   "notas": [
+    "Título 124 px, bases 390 e 524",
+    "Celular 640x1390, x 220, y 640, raio 104",
+    "Moldura 18 px, tela com raio 88",
+    "Sai 110 px pela borda de baixo",
+    "O que importa na tela fica acima de y 1248"
+   ]
+  },
+  {
+   "n": 5,
+   "nome": "Cartão único",
+   "uso": "explicar uma coisa só",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 300,
+     "w": 936,
+     "h": 948,
+     "r": 78,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Edição",
+     "x": 144,
+     "y": 412,
+     "px": 44,
+     "cor": "#A95821",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 132
+    },
+    {
+     "k": "txt",
+     "s": "Entrega com",
+     "x": 144,
+     "y": 528,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 526
+    },
+    {
+     "k": "txt",
+     "s": "excelência.",
+     "x": 144,
+     "y": 632,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 456
+    },
+    {
+     "k": "ret",
+     "x": 144,
+     "y": 740,
+     "w": 792,
+     "h": 96,
+     "r": 24,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 160,
+     "y": 756,
+     "w": 300,
+     "h": 64,
+     "r": 16,
+     "cor": "#C98A42",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 472,
+     "y": 756,
+     "w": 190,
+     "h": 64,
+     "r": 16,
+     "cor": "#A95821",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 674,
+     "y": 756,
+     "w": 246,
+     "h": 64,
+     "r": 16,
+     "cor": "#C98A42",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 144,
+     "y": 860,
+     "w": 792,
+     "h": 96,
+     "r": 24,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 230,
+     "y": 876,
+     "w": 420,
+     "h": 64,
+     "r": 16,
+     "cor": "#D9C3A8",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 662,
+     "y": 876,
+     "w": 180,
+     "h": 64,
+     "r": 16,
+     "cor": "#D9C3A8",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 144,
+     "y": 980,
+     "w": 792,
+     "h": 96,
+     "r": 24,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 160,
+     "y": 996,
+     "w": 560,
+     "h": 64,
+     "r": 16,
+     "cor": "#CDB597",
+     "a": 1
+    },
+    {
+     "k": "lin",
+     "pts": [
+      [
+       560,
+       716
+      ],
+      [
+       560,
+       1100
+      ]
+     ],
+     "esp": 6,
+     "cor": "#2B180A",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 536,
+     "y": 696,
+     "w": 48,
+     "h": 40,
+     "r": 12,
+     "cor": "#2B180A",
+     "a": 1
+    }
+   ],
+   "notas": [
+    "Cartão 936x948, x 72, y 300, raio 78",
+    "Recuo interno 72 px",
+    "Sobrelinha 44, título 96 (bases 528 e 632)",
+    "Linha do tempo: 3 faixas de 96, vão 24",
+    "Sem sombra: branco sobre pergaminho já separa"
+   ]
+  },
+  {
+   "n": 6,
+   "nome": "Dois cartões empilhados",
+   "uso": "duas dores ou duas vantagens",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 300,
+     "w": 936,
+     "h": 458,
+     "r": 78,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Preço",
+     "x": 144,
+     "y": 404,
+     "px": 44,
+     "cor": "#7A6A5E",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 113
+    },
+    {
+     "k": "txt",
+     "s": "Cobrava caro",
+     "x": 144,
+     "y": 530,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 551
+    },
+    {
+     "k": "ret",
+     "x": 144,
+     "y": 610,
+     "w": 792,
+     "h": 76,
+     "r": 38,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 144,
+     "y": 610,
+     "w": 720,
+     "h": 76,
+     "r": 38,
+     "cor": "#A95821",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "h": 458,
+     "r": 78,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Prazo",
+     "x": 144,
+     "y": 894,
+     "px": 44,
+     "cor": "#7A6A5E",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 110
+    },
+    {
+     "k": "txt",
+     "s": "Fora do prazo",
+     "x": 144,
+     "y": 1020,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 559
+    },
+    {
+     "k": "ret",
+     "x": 144,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 260,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 376,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 492,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 608,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 724,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 840,
+     "y": 1100,
+     "w": 96,
+     "h": 76,
+     "r": 20,
+     "cor": "#A95821",
+     "a": 1
+    }
+   ],
+   "notas": [
+    "Cartões 936x458, vão 32, raio 78",
+    "y 300 e y 790, fim em 1248",
+    "Rótulo 44 cinza, título 96",
+    "Um desenho de interface por cartão",
+    "Segundo entra 0,15 s depois do primeiro"
+   ]
+  },
+  {
+   "n": 7,
+   "nome": "Número gigante",
+   "uso": "prova: +50 clientes",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "+50",
+     "x": 540,
+     "y": 830,
+     "px": 440,
+     "cor": "#A95821",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.05,
+     "a": 1,
+     "larg": 781
+    },
+    {
+     "k": "txt",
+     "s": "clientes satisfeitos",
+     "x": 540,
+     "y": 964,
+     "px": 68,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 555
+    }
+   ],
+   "notas": [
+    "Número 440 px, tracking -0,05 em, base 830",
+    "Legenda 68 px, base 964",
+    "Relação número/legenda 6,5 para 1",
+    "Uma cor só no número",
+    "Dígitos rolam, legenda entra depois"
+   ]
+  },
+  {
+   "n": 8,
+   "nome": "Quatro provas",
+   "uso": "resumo dos números",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "Em números.",
+     "x": 540,
+     "y": 372,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 542
+    },
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 440,
+     "w": 452,
+     "h": 388,
+     "r": 64,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "+50",
+     "x": 120,
+     "y": 646,
+     "px": 150,
+     "cor": "#A95821",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 273
+    },
+    {
+     "k": "txt",
+     "s": "clientes",
+     "x": 120,
+     "y": 770,
+     "px": 42,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 144
+    },
+    {
+     "k": "ret",
+     "x": 556,
+     "y": 440,
+     "w": 452,
+     "h": 388,
+     "r": 64,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "+80",
+     "x": 604,
+     "y": 646,
+     "px": 150,
+     "cor": "#A95821",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 275
+    },
+    {
+     "k": "txt",
+     "s": "vídeos",
+     "x": 604,
+     "y": 770,
+     "px": 42,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 122
+    },
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 860,
+     "w": 452,
+     "h": 388,
+     "r": 64,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "+10",
+     "x": 120,
+     "y": 1066,
+     "px": 150,
+     "cor": "#A95821",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 241
+    },
+    {
+     "k": "txt",
+     "s": "estilos",
+     "x": 120,
+     "y": 1190,
+     "px": 42,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 120
+    },
+    {
+     "k": "ret",
+     "x": 556,
+     "y": 860,
+     "w": 452,
+     "h": 388,
+     "r": 64,
+     "cor": "#2B180A",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "+2",
+     "x": 604,
+     "y": 1066,
+     "px": 150,
+     "cor": "#C98A42",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 177
+    },
+    {
+     "k": "txt",
+     "s": "anos em design",
+     "x": 604,
+     "y": 1190,
+     "px": 42,
+     "cor": "#F6F0E9",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 290
+    }
+   ],
+   "notas": [
+    "Cartões 452x388, vão 32, raio 64",
+    "x 72 e 556, y 440 e 860, fim em 1248",
+    "Número 150, legenda 42, recuo 48",
+    "Um cartão escuro marca o último",
+    "Entram de cima pra baixo, 0,08 s de atraso"
+   ]
+  },
+  {
+   "n": 9,
+   "nome": "Carrossel de destaques",
+   "uso": "portfólio, vários estilos",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "+10 estilos.",
+     "x": 540,
+     "y": 372,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 458
+    },
+    {
+     "k": "ret",
+     "x": -692,
+     "y": 440,
+     "w": 800,
+     "h": 700,
+     "r": 78,
+     "cor": "#E3D3C0",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": -628.0,
+     "y": 510.0,
+     "w": 272.0,
+     "h": 24.500000000000004,
+     "r": 99,
+     "cor": "#CDB597",
+     "a": 1
+    },
+    {
+     "k": "tri",
+     "x": -292.0,
+     "y": 790.0,
+     "l": 91.0,
+     "cor": "#2B180A"
+    },
+    {
+     "k": "ret",
+     "x": 140,
+     "y": 440,
+     "w": 800,
+     "h": 700,
+     "r": 78,
+     "cor": "#E3D3C0",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 204.0,
+     "y": 510.0,
+     "w": 272.0,
+     "h": 24.500000000000004,
+     "r": 99,
+     "cor": "#CDB597",
+     "a": 1
+    },
+    {
+     "k": "tri",
+     "x": 540.0,
+     "y": 790.0,
+     "l": 91.0,
+     "cor": "#2B180A"
+    },
+    {
+     "k": "ret",
+     "x": 972,
+     "y": 440,
+     "w": 800,
+     "h": 700,
+     "r": 78,
+     "cor": "#E3D3C0",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 1036.0,
+     "y": 510.0,
+     "w": 272.0,
+     "h": 24.500000000000004,
+     "r": 99,
+     "cor": "#CDB597",
+     "a": 1
+    },
+    {
+     "k": "tri",
+     "x": 1372.0,
+     "y": 790.0,
+     "l": 91.0,
+     "cor": "#2B180A"
+    },
+    {
+     "k": "ret",
+     "x": 442,
+     "y": 1200,
+     "w": 88,
+     "h": 12,
+     "r": 6,
+     "cor": "#2B180A",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 546,
+     "y": 1200,
+     "w": 30,
+     "h": 12,
+     "r": 6,
+     "cor": "#7A6A5E",
+     "a": 0.45
+    },
+    {
+     "k": "ret",
+     "x": 592,
+     "y": 1200,
+     "w": 30,
+     "h": 12,
+     "r": 6,
+     "cor": "#7A6A5E",
+     "a": 0.45
+    },
+    {
+     "k": "ret",
+     "x": 638,
+     "y": 1200,
+     "w": 30,
+     "h": 12,
+     "r": 6,
+     "cor": "#7A6A5E",
+     "a": 0.45
+    }
+   ],
+   "notas": [
+    "Cartão central 800x700, x 140, vão 32",
+    "Vizinhos aparecem 108 px de cada lado",
+    "Marcador em traços: ativo 88x12, outros 30x12, vão 16",
+    "Passo do carrossel: 832 px",
+    "Tudo o que é lido fica no cartão central"
+   ]
+  },
+  {
+   "n": 10,
+   "nome": "Lista com foco",
+   "uso": "itens falados em sequência",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "O que muda.",
+     "x": 540,
+     "y": 372,
+     "px": 96,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 522
+    },
+    {
+     "k": "ret",
+     "x": 72,
+     "y": 440,
+     "w": 936,
+     "h": 584,
+     "r": 78,
+     "cor": "#FFFFFF",
+     "a": 1
+    },
+    {
+     "k": "ret",
+     "x": 120,
+     "y": 488,
+     "w": 120,
+     "h": 120,
+     "r": 30,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Edição de alto nível",
+     "x": 284,
+     "y": 566,
+     "px": 56,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 0.38,
+     "larg": 471
+    },
+    {
+     "k": "ret",
+     "x": 120,
+     "y": 672,
+     "w": 120,
+     "h": 120,
+     "r": 30,
+     "cor": "#C98A42",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Preço que cabe no bolso",
+     "x": 284,
+     "y": 750,
+     "px": 56,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 603
+    },
+    {
+     "k": "ret",
+     "x": 120,
+     "y": 856,
+     "w": 120,
+     "h": 120,
+     "r": 30,
+     "cor": "#F1E7DB",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Entrega com excelência",
+     "x": 284,
+     "y": 934,
+     "px": 56,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "e",
+     "trk": -0.015,
+     "a": 0.38,
+     "larg": 586
+    },
+    {
+     "k": "lin",
+     "pts": [
+      [
+       284,
+       632
+      ],
+      [
+       936,
+       632
+      ]
+     ],
+     "esp": 2,
+     "cor": "#E6DCD0",
+     "a": 1
+    },
+    {
+     "k": "lin",
+     "pts": [
+      [
+       284,
+       816
+      ],
+      [
+       936,
+       816
+      ]
+     ],
+     "esp": 2,
+     "cor": "#E6DCD0",
+     "a": 1
+    }
+   ],
+   "notas": [
+    "Painel 936x584, y 440, raio 78",
+    "3 linhas de 184 px, ícone 120, raio 30",
+    "Texto 56 px em x 284",
+    "Item falado 100%, outros 38%",
+    "O foco troca na palavra falada"
+   ]
+  },
+  {
+   "n": 11,
+   "nome": "Assinatura noturna",
+   "uso": "nome da marca",
+   "fundo": "#2B180A",
+   "itens": [
+    {
+     "k": "marca",
+     "x": 540,
+     "y": 800,
+     "w": 640,
+     "cor": "#F6F0E9"
+    }
+   ],
+   "notas": [
+    "Fundo noite, única tela escura do meio",
+    "Lettering oficial com 640 px, base 800",
+    "Só o nome, sem linha de apoio",
+    "Ocupa menos de 15% da tela",
+    "Segura 1,2 s parado (estimado)"
+   ]
+  },
+  {
+   "n": 12,
+   "nome": "Chamada final",
+   "uso": "WhatsApp e link da bio",
+   "fundo": "#F6F0E9",
+   "itens": [
+    {
+     "k": "txt",
+     "s": "Chame agora.",
+     "x": 540,
+     "y": 600,
+     "px": 136,
+     "cor": "#2B180A",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.028,
+     "a": 1,
+     "larg": 816
+    },
+    {
+     "k": "ret",
+     "x": 190,
+     "y": 730,
+     "w": 700,
+     "h": 150,
+     "r": 75.0,
+     "cor": "#A95821",
+     "a": 1
+    },
+    {
+     "k": "txt",
+     "s": "Chamar no WhatsApp",
+     "x": 540.0,
+     "y": 824.88,
+     "px": 56,
+     "cor": "#FFFFFF",
+     "peso": 600,
+     "al": "c",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 546
+    },
+    {
+     "k": "txt",
+     "s": "ou clique no link da bio",
+     "x": 540,
+     "y": 990,
+     "px": 52,
+     "cor": "#7A6A5E",
+     "peso": 500,
+     "al": "c",
+     "trk": -0.015,
+     "a": 1,
+     "larg": 505
+    }
+   ],
+   "notas": [
+    "Título 136 px, base 600",
+    "Botão 700x150, x 190, y 730, raio 75",
+    "Texto do botão 56 px, peso 600",
+    "Segunda opção 52 px, sem botão, base 990",
+    "Um botão só: a segunda opção é texto"
+   ]
+  }
+ ]
+}

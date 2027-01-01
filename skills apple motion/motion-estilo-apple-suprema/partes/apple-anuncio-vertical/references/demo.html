@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>demo</title><style>body{margin:0;background:#222}canvas{display:block}</style>
+<canvas id="v" width="1080" height="1920" style="height:100vh"></canvas>
+<script src="anuncio-vertical.js"></script><script src="demo.js"></script>
+<script>const x=v.getContext('2d'),t0=performance.now();let pausa=0;
+(function q(){if(!pausa)DEMO.desenha(x,((performance.now()-t0)/1000)%DEMO.dur,{guia:location.hash==='#guia'});requestAnimationFrame(q)})()</script>

@@ -1,0 +1,85 @@
+{
+ "dur": 44.6,
+ "saida": "mix.wav",
+ "voz": "take1.wav",
+ "falas": [
+  {
+   "inicio": 0,
+   "fim": 2.62,
+   "alvo": 0.2
+  },
+  {
+   "inicio": 3.46,
+   "fim": 9.65,
+   "alvo": 4.35
+  },
+  {
+   "inicio": 9.82,
+   "fim": 12.26,
+   "alvo": 10.89
+  },
+  {
+   "inicio": 12.87,
+   "fim": 14.92,
+   "alvo": 13.85
+  },
+  {
+   "inicio": 15.55,
+   "fim": 17.15,
+   "alvo": 16.9
+  },
+  {
+   "inicio": 17.26,
+   "fim": 18.95,
+   "alvo": 18.81
+  },
+  {
+   "inicio": 19.1,
+   "fim": 20.4,
+   "alvo": 20.9
+  },
+  {
+   "inicio": 21.12,
+   "fim": 23.05,
+   "alvo": 23.02
+  },
+  {
+   "inicio": 23.42,
+   "fim": 24.7,
+   "alvo": 25.62
+  },
+  {
+   "inicio": 25.22,
+   "fim": 28.14,
+   "alvo": 27.72
+  },
+  {
+   "inicio": 28.36,
+   "fim": 30.55,
+   "alvo": 31.11
+  },
+  {
+   "inicio": 31.17,
+   "fim": 34.96,
+   "alvo": 34.57
+  },
+  {
+   "inicio": 35.38,
+   "fim": 37.95,
+   "alvo": 39.13
+  }
+ ],
+ "sfx": "sfx_stem.wav",
+ "sfx_db": 2,
+ "sfx_sob_voz_db": -2,
+ "musica": "musica-2-your-breath.mp3",
+ "musica_ini": 0,
+ "musica_lufs": -24,
+ "duck_db": -5,
+ "musica_muda": [
+  [
+   33.6,
+   34.55
+  ]
+ ]
+}

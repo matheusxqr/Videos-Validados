@@ -1,0 +1,17 @@
+@font-face{font-family:Bricolage;src:url(../fonts/Bricolage.ttf);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Figtree;src:url(../fonts/Figtree.ttf);font-weight:300 900}
+@font-face{font-family:Inter;src:url(../fonts/Inter.ttf);font-weight:100 900}
+@font-face{font-family:Nunito;src:url(../fonts/Nunito.ttf);font-weight:200 1000}
+@font-face{font-family:Rubik;src:url(../fonts/Rubik.ttf);font-weight:300 900}
+@font-face{font-family:Pacifico;src:url(../fonts/Pacifico.ttf)}
+@font-face{font-family:Poppins;src:url(../fonts/Poppins-Regular.ttf);font-weight:400}
+@font-face{font-family:Poppins;src:url(../fonts/Poppins-Medium.ttf);font-weight:500}
+@font-face{font-family:Poppins;src:url(../fonts/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Poppins;src:url(../fonts/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:Poppins;src:url(../fonts/Poppins-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Poppins;src:url(../fonts/Poppins-Black.ttf);font-weight:900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+.scene{position:absolute;inset:0;overflow:hidden}
+.abs{position:absolute}.kt{position:absolute;white-space:pre}.kt span{display:inline-block;white-space:pre;will-change:transform}

@@ -1,0 +1,21 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf8"><title>16 previsões pra 2027</title>
+<style>
+@font-face{font-family:IT;src:url(fonts/InterTight.ttf);font-weight:100 900}
+@font-face{font-family:IS;src:url(fonts/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:IS;src:url(fonts/InstrumentSerif-Italic.ttf);font-style:italic}
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}canvas{display:block}
+</style><body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="tempos.js"></script><script src="clipes/lista.js"></script><script src="motor.js"></script><script src="cenas.js"></script>
+<script>
+const PESSOAS='executivo1 executivo2 executivo3 executivo4 politico debate-esq debate-dir cientista'.split(' ');
+const quadroFinal=async x=>{FT=x;const c=plano(x);VEL=0;await pinta(x,c);await sobre(x,c);const n=VEL>5?Math.min(8,Math.max(3,Math.ceil(VEL/7))):1;
+ if(n>1){const z=soma.x;z.globalAlpha=1;z.drawImage(cv,0,0);for(let j=1;j<n;j++){const y=Math.min(x+j/n*MEIO,c.b-1e-5);await pinta(y,c);await sobre(y,c);z.globalAlpha=1/(j+1);z.drawImage(cv,0,0);}t=x;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.drawImage(soma,0,0);}
+ window.AMOSTRAS=n;grao(c.c===TINTA?.15:.22);};
+window.renderFrame=quadroFinal;
+(async()=>{await Promise.all([document.fonts.load('800 100px IT','ãç'),document.fonts.load('200 100px IT'),document.fonts.load('100px IS','ã'),document.fonts.load('italic 100px IS','ç')]);
+ await Promise.all([['papel','img/papel.jpg'],['C27','img/C27.png'],['foguete','obj/foguete.webp'],...PESSOAS.map(n=>['p_'+n,`img/pessoas/${n}.png`]),...[...PARADA,...PESSOAS].map(n=>['z_'+n,`prof/${n}.png`])].map(async([n,f])=>IMG[n]=await carrega(f)));
+ await Promise.all([0,1,2].map(async i=>GR[i]=g.createPattern(await carrega(`img/grao${i}.png`),'repeat')));
+ {const O={wt:800},w=larg('de 202',190,O)+larg('7',190,O);PF.x=540-(w+40)/2+w+18;}
+ PARTE[1]={x:540,y:960,r:30,c:VERM};for(let n=2;n<=16;n++){const a=PREV[n][0],x=a-VOO-.03;PTS={};FT=x;await pinta(x,plano(x));PARTE[n]={...PTS};}
+ window.READY=true;})().catch(e=>{console.error(e.stack||e.message);});
+</script></body></html>

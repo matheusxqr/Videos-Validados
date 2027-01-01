@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>apple.js</title>
+<style>
+@font-face{font-family:"Inter Display";font-weight:500;src:url(../../../fontes/inter-4.1/InterDisplay-Medium.woff2)}
+@font-face{font-family:"Inter Display";font-weight:600;src:url(../../../fontes/inter-4.1/InterDisplay-SemiBold.woff2)}
+@font-face{font-family:"Inter Display";font-weight:700;src:url(../../../fontes/inter-4.1/InterDisplay-Bold.woff2)}
+body{margin:0;background:#ddd;display:grid;place-items:center}canvas{height:100vh}
+</style><canvas id="c" width="1080" height="1920"></canvas>
+<script src="../scripts/apple.js"></script><script src="cenas.js"></script>
+<script>
+const ctx = document.getElementById('c').getContext('2d');
+const pronto = Promise.all([500, 600, 700].map((p) => document.fonts.load(`${p} 40px "Inter Display"`)));
+window.quadro = (t) => { ctx.setTransform(1, 0, 0, 1, 0, 0); CENAS.desenha(ctx, t); };
+if (!location.hash) pronto.then(() => { const z = performance.now(); (function f() { quadro(((performance.now() - z) / 1000) % CENAS.total); requestAnimationFrame(f); })(); });
+</script>

@@ -1,0 +1,22 @@
+11 · Quando os planos mudam (Tiago 4:15) · "stickman no papel" (animação do 05 + visual do 09) · PRÉVIA (não publicar)
+
+Música
+  "Ambient Piano & Pad - Ambient Piano Music" · JuliusH (Pixabay)
+  https://pixabay.com/music/modern-classical-ambient-piano-amp-pad-ambient-piano-music-1133/
+  Pixabay Content License (https://pixabay.com/service/license-summary/): uso livre, sem atribuição obrigatória.
+  Content ID: NÃO (página da faixa conferida em 10/12/2026). Mesma mixagem do 05.
+
+Efeitos sonoros (todos gravados, nenhum gerado em código)
+  pop, pop2, whoosh, click, ding: assets/sfx da skill reels-ui-cards-apple-motion (banco interno de SFX do Matheus).
+  Freesound, CC0 (atribuição não exigida, citada por cortesia):
+    papel     "24 Cardboard Sliding Hand" · Coral_Island_Studios · https://freesound.org/people/Coral_Island_Studios/sounds/459432
+    cresce    "rise5.wav" · soneproject · https://freesound.org/people/soneproject/sounds/334525
+    marcador  "Marker" · LinaManjarrez · https://freesound.org/people/LinaManjarrez/sounds/560140
+    lápis     "Pencil writing on paper (1 stroke, Take A)" · ani_music · https://freesound.org/people/ani_music/sounds/632473
+    lápis 2   "Pencil writing on paper (1 stroke, Take B)" · ani_music · https://freesound.org/people/ani_music/sounds/632472
+              (no lugar do primeiro pop do 05, nos compromissos da agenda)
+  Nenhum efeito CC BY: não há crédito obrigatório.
+
+Voz: Marco Doesse (comum/voz_corte.wav).
+Fontes: Fredoka (SIL OFL) e Sacramento (SIL OFL, Brian J. Bonislawsky / Astigmatic).
+Imagem: 100% gerada em código (bonequinho de palito em tinta sobre papel procedural), sem stock nem IA.

@@ -1,0 +1,91 @@
+{
+  "titulo": "Exemplo: abertura de 6 s (só pra modelo)",
+  "duracao_s": 6,
+  "formato": "1080x1920",
+  "fps": 60,
+  "publica": "Reels e Shorts",
+  "tempos": "estimados",
+  "visual": {
+    "estilo": "minimalista premium, comercial da Apple",
+    "fundos": {"claro": "#f5f8fa", "escuro": "#05070d"},
+    "acento": "#2979fa",
+    "texto": "#0a1642",
+    "fonte": "Plus Jakarta Sans",
+    "pesos": "450 normal, 740 destaque",
+    "notas": "uma palavra destacada por linha"
+  },
+  "musica": {"clima": "piano leve com pulso eletrônico", "bpm": 100, "entra_s": 0, "sai_s": 6, "nivel_db": -22, "notas": "abaixa 6 dB sob a fala"},
+  "narracao": {"voz": "masculina calma pt-BR", "texto": "Teu motion parece travado? Dá pra resolver em três passos."},
+  "cenas": [
+    {
+      "id": 1, "nome": "gancho",
+      "inicio": 0.0, "fim": 2.3,
+      "acontece": "uma bolinha azul cai no meio da tela vazia, quica e a pergunta se escreve em volta dela",
+      "fala": {"texto": "Teu motion parece travado?", "inicio": 0.3, "fim": 1.9},
+      "fundo": "claro, deriva de escala 1 a 1,04 em 2,3 s",
+      "camera": {"movimento": "parada"},
+      "textos": [
+        {"texto": "teu motion", "destaque": false, "y": 860, "entra": 0.55, "sai": 2.15, "animacao": "letra a letra 160 ms, passo 22 ms, outCubic", "saida": "blur pra cima 260 ms inQuad"},
+        {"texto": "parece travado?", "destaque": true, "y": 960, "entra": 0.8, "sai": 2.2, "animacao": "letra a letra 160 ms, passo 22 ms, outCubic", "saida": "blur pra cima 260 ms inQuad"}
+      ],
+      "objetos": [
+        {"nome": "bolinha azul", "tipo": "2D", "entra": 0.0, "sai": 2.3, "movimento": "de (540,-80) cai até (540,1080) e quica 2x, cada quique 40% mais baixo", "curva": "inQuad na queda, mola 3/.5 no quique", "blur": "vertical só na queda", "squash": "1 quadro em cada impacto, volta com mola", "saida": "cresce até cobrir a tela e vira o fundo da cena 2, 380 ms"}
+      ],
+      "eventos": [
+        {"t": 0.42, "o_que": "bolinha bate no chão invisível (y=1080)"},
+        {"t": 0.95, "o_que": "segundo quique, menor"},
+        {"t": 1.6, "o_que": "bolinha assenta, texto termina de escrever"}
+      ],
+      "transicao": {"tipo": "bolinha engole a tela", "inicio": 1.92, "dur": 0.38, "curva": "encolhe invertido"}
+    },
+    {
+      "id": 2, "nome": "promessa",
+      "inicio": 2.3, "fim": 4.5,
+      "acontece": "fundo azul; o número 3 cai do topo e trava no centro",
+      "fala": {"texto": "Dá pra resolver em três passos.", "inicio": 2.3, "fim": 4.2},
+      "fundo": "azul do acento em degradê, deriva 1 a 1,03",
+      "camera": {"movimento": "push in", "de": "escala 1", "para": "escala 1,05", "curva": "linear", "inicio": 2.3, "fim": 4.5},
+      "textos": [
+        {"texto": "em", "destaque": false, "y": 760, "entra": 2.5, "sai": 4.3, "animacao": "palavra sobe 40 px, 380 ms, outCubic", "saida": "corre pra esquerda com blur 220 ms"},
+        {"texto": "passos", "destaque": true, "y": 1180, "entra": 3.2, "sai": 4.35, "animacao": "palavra sobe 40 px, 400 ms, outCubic", "saida": "corre pra esquerda com blur 220 ms"}
+      ],
+      "objetos": [
+        {"nome": "número 3", "tipo": "3D", "entra": 2.6, "sai": 4.4, "movimento": "cai de y=-200 até y=960 girando 90° no eixo Y até ficar de frente", "curva": "outCubic, para com mola 2,4/.55", "blur": "vertical só na queda", "squash": "não (é texto)", "saida": "gira de lado e some com blur, 240 ms"}
+      ],
+      "eventos": [
+        {"t": 3.0, "o_que": "3 trava no centro"},
+        {"t": 3.6, "o_que": "brilho corre pela borda do 3"}
+      ],
+      "transicao": {"tipo": "saída de lado com foco", "inicio": 4.25, "dur": 0.25, "curva": "inQuad"}
+    },
+    {
+      "id": 3, "nome": "passo 1",
+      "inicio": 4.45, "fim": 6.0,
+      "acontece": "cartão branco entra de baixo com o selo 1",
+      "fala": null,
+      "fundo": "claro, deriva 1 a 1,02",
+      "camera": {"movimento": "parada"},
+      "textos": [
+        {"texto": "easing", "destaque": true, "y": 980, "entra": 4.9, "sai": 6.0, "animacao": "letra a letra 150 ms, passo 20 ms, outCubic", "saida": "fica (corta pra próxima cena)"}
+      ],
+      "objetos": [
+        {"nome": "cartão com selo 1", "tipo": "2D", "entra": 4.45, "sai": 6.0, "movimento": "sobe de y=2100 até y=960, passa 8% e volta", "curva": "mola 2,4/.55", "blur": "vertical nos primeiros 250 ms", "squash": "não", "saida": "segue pra próxima cena"}
+      ],
+      "eventos": [
+        {"t": 4.95, "o_que": "cartão assenta"},
+        {"t": 5.6, "o_que": "selo 1 pulsa"}
+      ],
+      "transicao": {"tipo": "corte (fim do exemplo)"}
+    }
+  ],
+  "sfx": [
+    {"t": 0.43, "som": "bola_quique", "ganho_db": -11, "pan": 0, "evento": "bolinha bate", "tipo": "impacto", "intensidade": 3},
+    {"t": 0.96, "som": "bola_quique", "ganho_db": -15, "pan": 0, "evento": "segundo quique", "tipo": "impacto", "intensidade": 2},
+    {"t": 1.95, "som": "whoosh_grande", "ganho_db": -12, "pan": 0, "evento": "bolinha engole a tela", "tipo": "transicao", "intensidade": 3},
+    {"t": 3.01, "som": "thump_macio", "ganho_db": -10, "pan": 0, "evento": "3 trava", "tipo": "impacto", "intensidade": 3},
+    {"t": 3.6, "som": "brilho_1", "ganho_db": -16, "pan": 0.3, "evento": "brilho na borda", "tipo": "aparicao", "intensidade": 1},
+    {"t": 4.27, "som": "whoosh_curto", "ganho_db": -13, "pan": -0.4, "evento": "saída de lado", "tipo": "transicao", "intensidade": 2},
+    {"t": 4.96, "som": "cartao_1", "ganho_db": -12, "pan": 0, "evento": "cartão assenta", "tipo": "impacto", "intensidade": 2},
+    {"t": 5.6, "som": "pop_suave_2", "ganho_db": -14, "pan": 0, "evento": "selo pulsa", "tipo": "aparicao", "intensidade": 1}
+  ]
+}

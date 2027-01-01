@@ -1,0 +1,1852 @@
+[
+{
+"t": 0.13,
+"som": "whoosh_curto",
+"ganho_db": -12,
+"pan": -0.5,
+"evento": "aviaozinho atravessa e some",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 2
+},
+{
+"t": 0.27,
+"som": "pop_suave_3",
+"ganho_db": -14,
+"pan": -0.4,
+"evento": "aviao vira bolinha",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 2
+},
+{
+"t": 0.533,
+"som": "bola_quique",
+"ganho_db": -11,
+"pan": -0.3,
+"evento": "bolinha bate no o de motion",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 3
+},
+{
+"t": 0.8,
+"som": "bola_quique",
+"ganho_db": -13,
+"pan": -0.1,
+"evento": "bolinha bate no t",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 2
+},
+{
+"t": 1.067,
+"som": "bola_quique",
+"ganho_db": -13,
+"pan": 0.2,
+"evento": "bolinha bate no on",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 2
+},
+{
+"t": 1.267,
+"som": "tick_2",
+"ganho_db": -20,
+"pan": -0.2,
+"evento": "palavra fica entra",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 1.4,
+"som": "tick_4",
+"ganho_db": -20,
+"pan": 0.0,
+"evento": "palavra horrivel entra",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 1.667,
+"som": "risco_traco",
+"ganho_db": -16,
+"pan": 0.1,
+"evento": "sublinhado desenhado",
+"tipo": "movimento",
+"material": "caneta macia",
+"intensidade": 2
+},
+{
+"t": 2.1,
+"som": "swipe_vertical",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "tela sobe e sai",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 2.2,
+"som": "pop_suave_1",
+"ganho_db": -12,
+"pan": -0.3,
+"evento": "pilula azul aparece",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 2.33,
+"som": "tick_1",
+"ganho_db": -21,
+"pan": -0.1,
+"evento": "o meu tambem digitado",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 2.6,
+"som": "slide_ui",
+"ganho_db": -15,
+"pan": 0.3,
+"evento": "campo ficava entra pela direita",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 2.7,
+"som": "tick_3",
+"ganho_db": -21,
+"pan": 0.0,
+"evento": "ficava digitado",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 3.333,
+"som": "pop_suave_2",
+"ganho_db": -14,
+"pan": 0.35,
+"evento": "botao seta vira bola azul",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 3.5,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.2,
+"evento": "circulo azul expande e toma a tela",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 3.6,
+"som": "tick_2",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "este aqui foi digitado",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 4.3,
+"som": "whoosh_macio",
+"ganho_db": -11,
+"pan": -0.2,
+"evento": "faixas giram, terminal vira cartao",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 4.33,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "cartao editado por Claude assenta",
+"tipo": "impacto",
+"material": "vidro fosco",
+"intensidade": 3
+},
+{
+"t": 4.667,
+"som": "slide_ui",
+"ganho_db": -17,
+"pan": 0.15,
+"evento": "barra de progresso enche",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 5.0,
+"som": "ding_sucesso",
+"ganho_db": -15,
+"pan": 0.3,
+"evento": "check no cartao",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 2
+},
+{
+"t": 5.133,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "tela encolhe no icone 5",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 5.3,
+"som": "thump_macio",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "icone 5 assenta",
+"tipo": "impacto",
+"material": "bloco macio",
+"intensidade": 3
+},
+{
+"t": 5.533,
+"som": "pop_suave_1",
+"ganho_db": -16,
+"pan": 0.0,
+"evento": "icone orbital aparece",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 5.6,
+"som": "pop_suave_2",
+"ganho_db": -16,
+"pan": 0.4,
+"evento": "icone orbital aparece",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 5.667,
+"som": "pop_suave_3",
+"ganho_db": -16,
+"pan": 0.3,
+"evento": "icone orbital aparece",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 5.733,
+"som": "pop_suave_1",
+"ganho_db": -16,
+"pan": -0.25,
+"evento": "icone orbital aparece",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 5.8,
+"som": "pop_suave_2",
+"ganho_db": -16,
+"pan": -0.45,
+"evento": "icone orbital aparece",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 6.067,
+"som": "tick_4",
+"ganho_db": -21,
+"pan": 0.0,
+"evento": "cinco regras digitado",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 7.133,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "onda azul sobe de baixo",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 7.333,
+"som": "tick_1",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "e a ultima",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 7.4,
+"som": "anel_pulso",
+"ganho_db": -18,
+"pan": 0.0,
+"evento": "aneis em volta do cadeado",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 1
+},
+{
+"t": 8.1,
+"som": "cadeado_fecha",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "cadeado fecha",
+"tipo": "clique",
+"material": "metal macio",
+"intensidade": 4
+},
+{
+"t": 8.2,
+"som": "tick_3",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "e a mais importante",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 9.267,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": -0.25,
+"evento": "tela azul encolhe no numero 1",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 9.467,
+"som": "pop_grave",
+"ganho_db": -10,
+"pan": -0.4,
+"evento": "numero 1 nasce",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 3
+},
+{
+"t": 10.3,
+"som": "pop_suave_1",
+"ganho_db": -14,
+"pan": 0.1,
+"evento": "easing entra",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 11.267,
+"som": "whoosh_curto",
+"ganho_db": -11,
+"pan": 0.2,
+"evento": "cartao do grafico entra pela direita",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 11.367,
+"som": "cartao_2",
+"ganho_db": -12,
+"pan": 0.1,
+"evento": "cartao assenta",
+"tipo": "impacto",
+"material": "vidro fosco",
+"intensidade": 2
+},
+{
+"t": 11.867,
+"som": "riser_curto",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": "ponto sobe desenhando a curva",
+"tipo": "movimento",
+"material": "ar tonal",
+"intensidade": 2
+},
+{
+"t": 12.067,
+"som": "ding_sucesso",
+"ganho_db": -17,
+"pan": 0.3,
+"evento": "ponto chega no topo, ease out",
+"tipo": "impacto",
+"material": "vidro",
+"intensidade": 2
+},
+{
+"t": 12.933,
+"som": "whoosh_curto",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "troca pro slider",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 2
+},
+{
+"t": 13.133,
+"som": "slide_ui",
+"ganho_db": -12,
+"pan": -0.2,
+"evento": "bolinha dispara no trilho",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 3
+},
+{
+"t": 13.2,
+"som": "tique_contador",
+"ganho_db": -18.0,
+"pan": -0.25,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.267,
+"som": "tique_contador",
+"ganho_db": -19.0,
+"pan": -0.1,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.333,
+"som": "tique_contador",
+"ganho_db": -20.0,
+"pan": 0.0,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.4,
+"som": "tique_contador",
+"ganho_db": -21.0,
+"pan": 0.1,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.467,
+"som": "tique_contador",
+"ganho_db": -22.0,
+"pan": 0.18,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.533,
+"som": "tique_contador",
+"ganho_db": -23.0,
+"pan": 0.24,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.667,
+"som": "tique_contador",
+"ganho_db": -24.0,
+"pan": 0.3,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.8,
+"som": "tique_contador",
+"ganho_db": -25.0,
+"pan": 0.33,
+"evento": "fantasma do slider (freando)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 13.933,
+"som": "thump_macio",
+"ganho_db": -16,
+"pan": 0.35,
+"evento": "bolinha para (freia)",
+"tipo": "impacto",
+"material": "bloco macio",
+"intensidade": 2
+},
+{
+"t": 14.067,
+"som": "pop_suave_2",
+"ganho_db": -13,
+"pan": 0.0,
+"evento": "pilula pede ease out",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 14.867,
+"som": "swipe_vertical",
+"ganho_db": -9,
+"pan": 0.4,
+"evento": "painel escuro entra pela direita",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 15.0,
+"som": "pop_grave",
+"ganho_db": -11,
+"pan": 0.1,
+"evento": "numero 2 nasce",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 3
+},
+{
+"t": 15.733,
+"som": "whoosh_curto",
+"ganho_db": -9,
+"pan": -0.4,
+"evento": "motion blur entra voando da esquerda",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 15.93,
+"som": "thump_macio",
+"ganho_db": -15,
+"pan": 0.0,
+"evento": "texto para",
+"tipo": "impacto",
+"material": "bloco macio",
+"intensidade": 2
+},
+{
+"t": 16.8,
+"som": "whoosh_macio",
+"ganho_db": -11,
+"pan": 0.4,
+"evento": "saida pra direita",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 16.933,
+"som": "whoosh_curto",
+"ganho_db": -11,
+"pan": -0.55,
+"evento": "icone de blur entra pela esquerda",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 17.0,
+"som": "cartao_2",
+"ganho_db": -15,
+"pan": -0.4,
+"evento": "icone freia",
+"tipo": "impacto",
+"material": "vidro fosco",
+"intensidade": 2
+},
+{
+"t": 17.533,
+"som": "tick_4",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "de movimento",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 18.8,
+"som": "whoosh_curto",
+"ganho_db": -8,
+"pan": 0.6,
+"evento": "icone dispara e sai pela direita",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 19.067,
+"som": "whoosh_macio",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "troca de tela desfocada",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 2
+},
+{
+"t": 19.467,
+"som": "tique_contador",
+"ganho_db": -14,
+"pan": -0.25,
+"evento": "bola pula travada (sem blur)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 19.533,
+"som": "tique_contador",
+"ganho_db": -14,
+"pan": -0.05,
+"evento": "bola pula travada (sem blur)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 19.6,
+"som": "tique_contador",
+"ganho_db": -14,
+"pan": 0.1,
+"evento": "bola pula travada (sem blur)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 19.667,
+"som": "tique_contador",
+"ganho_db": -14,
+"pan": 0.25,
+"evento": "bola pula travada (sem blur)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 19.733,
+"som": "tique_contador",
+"ganho_db": -14,
+"pan": 0.4,
+"evento": "bola pula travada (sem blur)",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 20.467,
+"som": "toggle_on",
+"ganho_db": -9,
+"pan": 0.3,
+"evento": "dedo liga motion blur",
+"tipo": "clique",
+"material": "interruptor",
+"intensidade": 4
+},
+{
+"t": 20.55,
+"som": "whoosh_macio",
+"ganho_db": -12,
+"pan": 0.2,
+"evento": "rastro de blur acende",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 21.333,
+"som": "swipe_vertical",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "tela escura sai por cima",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 21.467,
+"som": "pop_grave",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "numero 3 nasce",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 3
+},
+{
+"t": 22.267,
+"som": "whoosh_curto",
+"ganho_db": -11,
+"pan": -0.5,
+"evento": "pilula over entra pela esquerda",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 22.333,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": -0.35,
+"evento": "over assenta",
+"tipo": "impacto",
+"material": "bloco",
+"intensidade": 3
+},
+{
+"t": 22.533,
+"som": "whoosh_curto",
+"ganho_db": -12,
+"pan": 0.5,
+"evento": "lap entra pela direita",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 22.667,
+"som": "cartao_2",
+"ganho_db": -11,
+"pan": 0.25,
+"evento": "lap encaixa sobre over",
+"tipo": "impacto",
+"material": "plastico macio",
+"intensidade": 3
+},
+{
+"t": 22.9,
+"som": "tick_2",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "sobreposicao",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 23.567,
+"som": "whoosh_macio",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "desfoque pra lista",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 23.7,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "linha titulo desliza",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 23.8,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "linha titulo encaixa",
+"tipo": "impacto",
+"material": "plastico macio",
+"intensidade": 2
+},
+{
+"t": 23.967,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "linha cartao desliza",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 24.067,
+"som": "cartao_2",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "linha cartao encaixa",
+"tipo": "impacto",
+"material": "plastico macio",
+"intensidade": 2
+},
+{
+"t": 24.233,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "linha imagem desliza",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 24.333,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "linha imagem encaixa",
+"tipo": "impacto",
+"material": "plastico macio",
+"intensidade": 2
+},
+{
+"t": 24.5,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "linha botao desliza",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 24.6,
+"som": "cartao_2",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "linha botao encaixa",
+"tipo": "impacto",
+"material": "plastico macio",
+"intensidade": 2
+},
+{
+"t": 25.5,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "onda azul com bolhas sobe",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 25.62,
+"som": "bolha",
+"ganho_db": -16,
+"pan": -0.55,
+"evento": "esferas 3D surgem",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 2
+},
+{
+"t": 25.9,
+"som": "tick_1",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "a tela",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 26.4,
+"som": "tick_3",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "nunca morre",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 26.533,
+"som": "bip_pulso",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "linha de batimento sobe (pico)",
+"tipo": "movimento",
+"material": "eletronico macio",
+"intensidade": 3
+},
+{
+"t": 27.467,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "tela encolhe no 4",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 27.667,
+"som": "pop_grave",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "numero 4 nasce",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 3
+},
+{
+"t": 28.267,
+"som": "bola_estica",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "squash entra achatado e abre",
+"tipo": "texto",
+"material": "borracha",
+"intensidade": 3
+},
+{
+"t": 28.733,
+"som": "bola_estica",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "stretch entra esticado",
+"tipo": "texto",
+"material": "borracha",
+"intensidade": 2
+},
+{
+"t": 29.8,
+"som": "whoosh_macio",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "tela desfoca, bola vem de cima",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 30.133,
+"som": "bola_quique",
+"ganho_db": -7,
+"pan": 0.0,
+"evento": "bola amassa no chao",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 5
+},
+{
+"t": 30.14,
+"som": "sub_drop",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "peso do impacto",
+"tipo": "impacto",
+"material": "grave",
+"intensidade": 4
+},
+{
+"t": 30.4,
+"som": "bola_estica",
+"ganho_db": -13,
+"pan": 0.0,
+"evento": "bola estica subindo",
+"tipo": "movimento",
+"material": "borracha",
+"intensidade": 3
+},
+{
+"t": 30.733,
+"som": "bolha",
+"ganho_db": -18,
+"pan": 0.25,
+"evento": "estica aparece",
+"tipo": "texto",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 31.42,
+"som": "whoosh_macio",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "troca pra da o peso",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 2
+},
+{
+"t": 31.867,
+"som": "bola_quique",
+"ganho_db": -8,
+"pan": 0.0,
+"evento": "bola cai no cartao",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 5
+},
+{
+"t": 31.875,
+"som": "thump_macio",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "cartao entorta com o peso",
+"tipo": "impacto",
+"material": "bloco macio",
+"intensidade": 4
+},
+{
+"t": 32.8,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "bola cresce e toma a tela",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 33.1,
+"som": "tick_2",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "5 sound effects",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 33.167,
+"som": "anel_pulso",
+"ganho_db": -19,
+"pan": 0.0,
+"evento": "aro tracejado em volta do cadeado",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 1
+},
+{
+"t": 33.55,
+"som": "cadeado_abre",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "cadeado abre",
+"tipo": "clique",
+"material": "metal macio",
+"intensidade": 4
+},
+{
+"t": 33.85,
+"som": "impacto_revelar",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "SFX e icone de onda revelados",
+"tipo": "impacto",
+"material": "grave com brilho",
+"intensidade": 5
+},
+{
+"t": 33.87,
+"som": "brilho_1",
+"ganho_db": -17,
+"pan": 0.15,
+"evento": "brilho da revelacao",
+"tipo": "marca",
+"material": "brilho",
+"intensidade": 2
+},
+{
+"t": 34.667,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "tela encolhe no circulo de som",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 34.9,
+"som": "pop_grave",
+"ganho_db": -13,
+"pan": 0.0,
+"evento": "botao de onda assenta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 2
+},
+{
+"t": 35.1,
+"som": "onda_audio",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "onda sonora pulsa e aro gira",
+"tipo": "movimento",
+"material": "eletronico macio",
+"intensidade": 1
+},
+{
+"t": 35.667,
+"som": "pop_suave_2",
+"ganho_db": -15,
+"pan": 0.0,
+"evento": "se mexe entra",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 36.667,
+"som": "whoosh_curto",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "troca pro teste sem som",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 2
+},
+{
+"t": 36.8,
+"som": "pop_suave_1",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "chip olha sem e bolinha nascem (ultimo som antes do silencio em 37.20)",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 40.267,
+"som": "toggle_on",
+"ganho_db": -8,
+"pan": 0.0,
+"evento": "chip vira agora com (alto-falante liga)",
+"tipo": "clique",
+"material": "interruptor",
+"intensidade": 4
+},
+{
+"t": 40.44,
+"som": "anel_pulso",
+"ganho_db": -13,
+"pan": 0.0,
+"evento": "anel se abre em volta da bola",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 3
+},
+{
+"t": 40.7,
+"som": "bola_estica",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "bola sobe esticada",
+"tipo": "movimento",
+"material": "borracha",
+"intensidade": 3
+},
+{
+"t": 41.2,
+"som": "bola_quique",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "bola amassa no alto, sob o chip",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 3
+},
+{
+"t": 41.47,
+"som": "whoosh_curto",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "bola despenca",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 41.567,
+"som": "bola_quique",
+"ganho_db": -4,
+"pan": 0.0,
+"evento": "bola bate no chao",
+"tipo": "impacto",
+"material": "borracha",
+"intensidade": 5
+},
+{
+"t": 41.575,
+"som": "sub_drop",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "peso do impacto",
+"tipo": "impacto",
+"material": "grave",
+"intensidade": 5
+},
+{
+"t": 41.66,
+"som": "anel_pulso",
+"ganho_db": -16,
+"pan": 0.0,
+"evento": "ondas no chao",
+"tipo": "marca",
+"material": "vidro",
+"intensidade": 2
+},
+{
+"t": 42.067,
+"som": "whoosh_macio",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "bola vira cartoes",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 42.267,
+"som": "cartao_1",
+"ganho_db": -9,
+"pan": -0.4,
+"evento": "cartao de texto abre",
+"tipo": "impacto",
+"material": "papel rigido",
+"intensidade": 3
+},
+{
+"t": 42.35,
+"som": "cartao_2",
+"ganho_db": -8,
+"pan": 0.0,
+"evento": "cartao de video abre",
+"tipo": "impacto",
+"material": "papel rigido",
+"intensidade": 4
+},
+{
+"t": 42.533,
+"som": "cartao_1",
+"ganho_db": -11,
+"pan": 0.4,
+"evento": "cartao de audio abre",
+"tipo": "impacto",
+"material": "papel rigido",
+"intensidade": 3
+},
+{
+"t": 42.62,
+"som": "slide_ui",
+"ganho_db": -17,
+"pan": 0.4,
+"evento": "cursor de mao entra",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 43.133,
+"som": "clique_ui",
+"ganho_db": -5,
+"pan": 0.05,
+"evento": "dedo clica no play",
+"tipo": "clique",
+"material": "clique",
+"intensidade": 5
+},
+{
+"t": 43.333,
+"som": "ding_sucesso",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "check confirma",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 4
+},
+{
+"t": 43.45,
+"som": "brilho_1",
+"ganho_db": -16,
+"pan": 0.0,
+"evento": "anel do check expande",
+"tipo": "marca",
+"material": "brilho",
+"intensidade": 2
+},
+{
+"t": 43.87,
+"som": "whoosh_reverso",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "cartoes recolhem numa bolinha",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 44.35,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "circulo escuro engole a tela",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 44.55,
+"som": "tick_4",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "se mexe e nao tem som",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 45.0,
+"som": "anel_pulso",
+"ganho_db": -20,
+"pan": 0.0,
+"evento": "circulo central pulsa (linha pontilhada)",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 1
+},
+{
+"t": 45.667,
+"som": "riser_curto",
+"ganho_db": -16,
+"pan": 0.0,
+"evento": "linha pontilhada ganha vida",
+"tipo": "movimento",
+"material": "ar tonal",
+"intensidade": 3
+},
+{
+"t": 45.75,
+"som": "onda_audio",
+"ganho_db": -15,
+"pan": 0.0,
+"evento": "forma de onda acende",
+"tipo": "movimento",
+"material": "eletronico macio",
+"intensidade": 3
+},
+{
+"t": 46.0,
+"som": "brilho_2",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": "palavra vida",
+"tipo": "marca",
+"material": "brilho",
+"intensidade": 2
+},
+{
+"t": 46.933,
+"som": "swipe_vertical",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "tela escura sai por cima",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 47.2,
+"som": "tick_1",
+"ganho_db": -21,
+"pan": 0.0,
+"evento": "quer encurtar digitado",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 47.533,
+"som": "pop_suave_1",
+"ganho_db": -13,
+"pan": -0.45,
+"evento": "seta esquerda aparece",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 47.567,
+"som": "pop_suave_3",
+"ganho_db": -13,
+"pan": 0.45,
+"evento": "seta direita aparece",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 47.667,
+"som": "slide_ui",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "pilula encurta",
+"tipo": "movimento",
+"material": "elastico",
+"intensidade": 3
+},
+{
+"t": 48.1,
+"som": "whoosh_macio",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "troca pra pasta",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 48.2,
+"som": "pasta_abre",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "pasta surge",
+"tipo": "impacto",
+"material": "cartolina",
+"intensidade": 3
+},
+{
+"t": 49.1,
+"som": "pop_grave",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "selo SFX carimba na pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 3
+},
+{
+"t": 49.167,
+"som": "pop_suave_1",
+"ganho_db": -17,
+"pan": -0.6,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 49.267,
+"som": "pop_suave_2",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 49.333,
+"som": "pop_suave_3",
+"ganho_db": -17,
+"pan": 0.3,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 49.433,
+"som": "pop_suave_1",
+"ganho_db": -17,
+"pan": 0.55,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 49.533,
+"som": "pop_suave_2",
+"ganho_db": -17,
+"pan": 0.45,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 49.633,
+"som": "pop_suave_3",
+"ganho_db": -17,
+"pan": 0.1,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 49.733,
+"som": "pop_suave_1",
+"ganho_db": -17,
+"pan": -0.3,
+"evento": "icone orbital sai da pasta",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 1
+},
+{
+"t": 50.1,
+"som": "tick_3",
+"ganho_db": -22,
+"pan": 0.0,
+"evento": "que eu uso nos meus projetos",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 51.333,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.0,
+"evento": "pasta cresce e vira a tela azul",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 4
+},
+{
+"t": 51.4,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.467,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.533,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.6,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.667,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.733,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.8,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.867,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 51.933,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0.0,
+"evento": "contador sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 52.0,
+"som": "ding_sucesso",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "contador chega em 100",
+"tipo": "impacto",
+"material": "vidro",
+"intensidade": 4
+},
+{
+"t": 52.2,
+"som": "pop_suave_2",
+"ganho_db": -15,
+"pan": 0.0,
+"evento": "sons entra",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 53.2,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": 0.0,
+"evento": "tela encolhe no cartao CLAUDE.md",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 53.333,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": 0.0,
+"evento": "cartao assenta",
+"tipo": "impacto",
+"material": "vidro fosco",
+"intensidade": 3
+},
+{
+"t": 53.55,
+"som": "tick_2",
+"ganho_db": -21,
+"pan": 0.0,
+"evento": "CLAUDE.md digitado",
+"tipo": "texto",
+"material": "ui",
+"intensidade": 1
+},
+{
+"t": 54.167,
+"som": "pop_suave_1",
+"ganho_db": -13,
+"pan": -0.2,
+"evento": "item da lista marcado",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 54.433,
+"som": "pop_suave_2",
+"ganho_db": -13,
+"pan": -0.2,
+"evento": "item da lista marcado",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 54.7,
+"som": "pop_suave_3",
+"ganho_db": -13,
+"pan": -0.2,
+"evento": "item da lista marcado",
+"tipo": "aparicao",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 55.1,
+"som": "slide_ui",
+"ganho_db": -14,
+"pan": 0.0,
+"evento": "cartao encolhe e sobe",
+"tipo": "movimento",
+"material": "ui",
+"intensidade": 2
+},
+{
+"t": 55.3,
+"som": "risco_traco",
+"ganho_db": -18,
+"pan": 0.0,
+"evento": "conector desce",
+"tipo": "movimento",
+"material": "linha",
+"intensidade": 1
+},
+{
+"t": 55.467,
+"som": "pop_grave",
+"ganho_db": -11,
+"pan": 0.0,
+"evento": "terminal nasce",
+"tipo": "aparicao",
+"material": "bolha",
+"intensidade": 3
+},
+{
+"t": 56.2,
+"som": "ding_sucesso",
+"ganho_db": -14,
+"pan": 0.25,
+"evento": "check no terminal",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 3
+},
+{
+"t": 56.733,
+"som": "whoosh_curto",
+"ganho_db": -10,
+"pan": 0.4,
+"evento": "painel de comentario entra pela direita",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 57.13,
+"som": "risco_traco",
+"ganho_db": -18,
+"pan": 0.0,
+"evento": "sublinhado de comenta SFX",
+"tipo": "movimento",
+"material": "caneta macia",
+"intensidade": 1
+},
+{
+"t": 57.333,
+"som": "tecla_1",
+"ganho_db": -12,
+"pan": -0.3,
+"evento": "tecla S F X",
+"tipo": "clique",
+"material": "teclado macio",
+"intensidade": 3
+},
+{
+"t": 57.467,
+"som": "tecla_2",
+"ganho_db": -12,
+"pan": -0.3,
+"evento": "tecla S F X",
+"tipo": "clique",
+"material": "teclado macio",
+"intensidade": 3
+},
+{
+"t": 57.6,
+"som": "tecla_3",
+"ganho_db": -12,
+"pan": -0.3,
+"evento": "tecla S F X",
+"tipo": "clique",
+"material": "teclado macio",
+"intensidade": 3
+},
+{
+"t": 57.97,
+"som": "clique_ui",
+"ganho_db": -7,
+"pan": 0.35,
+"evento": "dedo clica em enviar",
+"tipo": "clique",
+"material": "clique",
+"intensidade": 4
+},
+{
+"t": 58.067,
+"som": "enviar",
+"ganho_db": -10,
+"pan": 0.2,
+"evento": "comentario SFX voa",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 58.55,
+"som": "mensagem_chega",
+"ganho_db": -10,
+"pan": -0.2,
+"evento": "resposta te mando no direct",
+"tipo": "aparicao",
+"material": "vidro",
+"intensidade": 4
+},
+{
+"t": 59.2,
+"som": "whoosh_curto",
+"ganho_db": -10,
+"pan": 0.3,
+"evento": "aviaozinho decola",
+"tipo": "movimento",
+"material": "ar",
+"intensidade": 3
+},
+{
+"t": 59.5,
+"som": "whoosh_macio",
+"ganho_db": -11,
+"pan": -0.1,
+"evento": "logo volta, aviao cruza (loop com o 0,0)",
+"tipo": "transicao",
+"material": "ar",
+"intensidade": 3
+}
+]

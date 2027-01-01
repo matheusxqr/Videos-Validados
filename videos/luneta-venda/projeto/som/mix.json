@@ -1,0 +1,74 @@
+{
+ "dur": 28.0167,
+ "saida": "mix.wav",
+ "voz": "../voz/take2.wav",
+ "falas": [
+  {
+   "inicio": 0,
+   "fim": 3.5,
+   "alvo": 0.08
+  },
+  {
+   "inicio": 3.9,
+   "fim": 6.1,
+   "alvo": 3.98
+  },
+  {
+   "inicio": 6.35,
+   "fim": 8.3,
+   "alvo": 6.75
+  },
+  {
+   "inicio": 8.35,
+   "fim": 10.1,
+   "alvo": 8.77
+  },
+  {
+   "inicio": 10.15,
+   "fim": 10.95,
+   "alvo": 10.83
+  },
+  {
+   "inicio": 11.05,
+   "fim": 12.8,
+   "alvo": 11.89
+  },
+  {
+   "inicio": 13.22,
+   "fim": 15.55,
+   "alvo": 13.94
+  },
+  {
+   "inicio": 15.6,
+   "fim": 19.1,
+   "alvo": 16.62
+  },
+  {
+   "inicio": 19.3,
+   "fim": 21.4,
+   "alvo": 20.55
+  },
+  {
+   "inicio": 21.6,
+   "fim": 22.55,
+   "alvo": 22.85
+  },
+  {
+   "inicio": 22.68,
+   "fim": 23.55,
+   "alvo": 24.03
+  },
+  {
+   "inicio": 23.73,
+   "fim": 25.07,
+   "alvo": 25.18
+  }
+ ],
+ "sfx": "sfx_stem.wav",
+ "sfx_db": 3,
+ "sfx_sob_voz_db": -2,
+ "musica": "../../sfx/musica/serene-view_443.mp3",
+ "musica_ini": 15.5,
+ "musica_lufs": -27,
+ "duck_db": -6
+}

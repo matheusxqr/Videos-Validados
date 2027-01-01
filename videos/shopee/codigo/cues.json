@@ -1,0 +1,18 @@
+[
+{"t": 0.25, "sfx": "sacola_papel", "rel": -5, "nota": "sacola cai no piso"},
+{"t": 3.0, "sfx": "key1", "rel": -9, "nota": "digitação: tecla 1 (grupo de 5, conta como um efeito)"},
+{"t": 3.225, "sfx": "key3", "rel": -9, "nota": "digitação: tecla 2"},
+{"t": 3.47, "sfx": "key2", "rel": -9, "nota": "digitação: tecla 3"},
+{"t": 3.715, "sfx": "key5", "rel": -9, "nota": "digitação: tecla 4"},
+{"t": 3.94, "sfx": "key4", "rel": -9, "nota": "digitação: tecla 5"},
+{"t": 4.5, "sfx": "tap", "rel": -7, "nota": "toque na lupa"},
+{"t": 5.0, "sfx": "plush", "rel": -4, "nota": "fone pousa no pedestal"},
+{"t": 7.0, "sfx": "thump", "rel": -5, "nota": "bolsa pousa ao lado do tênis"},
+{"t": 8.0, "sfx": "bottle1", "rel": -6, "nota": "batom pousa"},
+{"t": 9.5, "sfx": "metal_clip", "rel": -6, "nota": "relógio pousa"},
+{"t": 15.0, "sfx": "caixa_cai", "rel": -5, "nota": "sacola cai dentro da caixa"},
+{"t": 15.5, "sfx": "caixa_baque", "rel": -6, "nota": "abas fecham"},
+{"t": 16.0, "sfx": "caixa_cai2", "rel": -8, "nota": "caixa pula e pousa"},
+{"t": 17.0, "sfx": "papelao_abre", "rel": -3, "nota": "caixa abre e solta a sacola"},
+{"t": 20.0, "sfx": "sacola_papel", "rel": -5, "nota": "sacola dá o último pulo e pousa"}
+]

@@ -1,0 +1,1152 @@
+[
+{
+"t": 0.13,
+"som": "whoosh_curto",
+"ganho_db": -12,
+"pan": -0.5,
+"evento": "aviao",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 0.27,
+"som": "pop_suave_3",
+"ganho_db": -14,
+"pan": -0.4,
+"evento": "aviao vira bola",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 0.533,
+"som": "bola_quique",
+"ganho_db": -11,
+"pan": -0.3,
+"evento": "bola quica",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 0.86,
+"som": "bola_quique",
+"ganho_db": -13,
+"pan": -0.1,
+"evento": "bola quica",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 1.2,
+"som": "bola_quique",
+"ganho_db": -13,
+"pan": 0.2,
+"evento": "bola quica",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 1.38,
+"som": "tick_2",
+"ganho_db": -20,
+"pan": -0.2,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 1.55,
+"som": "tick_4",
+"ganho_db": -20,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 1.97,
+"som": "risco_traco",
+"ganho_db": -16,
+"pan": 0.1,
+"evento": "pincelada",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 2.5,
+"som": "swipe_vertical",
+"ganho_db": -10,
+"pan": 0,
+"evento": "sai por cima",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 2.72,
+"som": "pop_suave_1",
+"ganho_db": -12,
+"pan": -0.3,
+"evento": "pilula",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 2.85,
+"som": "tick_1",
+"ganho_db": -21,
+"pan": -0.1,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 3.12,
+"som": "slide_ui",
+"ganho_db": -15,
+"pan": 0.3,
+"evento": "pilula branca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 3.22,
+"som": "tick_3",
+"ganho_db": -21,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 3.8,
+"som": "pop_suave_2",
+"ganho_db": -14,
+"pan": 0.35,
+"evento": "bola",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 3.99,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.2,
+"evento": "iris",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 4.15,
+"som": "tick_2",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 4.42,
+"som": "whoosh_macio",
+"ganho_db": -13,
+"pan": -0.2,
+"evento": "fileiras",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 4.62,
+"som": "tick_1",
+"ganho_db": -21,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 5.25,
+"som": "tick_3",
+"ganho_db": -21,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 5.58,
+"som": "tick_4",
+"ganho_db": -20,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 6.38,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": 0,
+"evento": "encolhe no simbolo",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 6.55,
+"som": "thump_macio",
+"ganho_db": -10,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 6.78,
+"som": "pop_suave_1",
+"ganho_db": -16,
+"pan": 0,
+"evento": "icone orbital",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 6.85,
+"som": "pop_suave_2",
+"ganho_db": -16,
+"pan": 0.4,
+"evento": "icone orbital",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 6.92,
+"som": "pop_suave_3",
+"ganho_db": -16,
+"pan": 0.3,
+"evento": "icone orbital",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 6.98,
+"som": "pop_suave_1",
+"ganho_db": -16,
+"pan": -0.25,
+"evento": "icone orbital",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 7.05,
+"som": "pop_suave_2",
+"ganho_db": -16,
+"pan": -0.45,
+"evento": "icone orbital",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 7.18,
+"som": "tick_4",
+"ganho_db": -21,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 7.4,
+"som": "brilho_2",
+"ganho_db": -19,
+"pan": 0.1,
+"evento": "nome luneta",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 8.83,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0,
+"evento": "cobre sobe",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 9.03,
+"som": "tick_1",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 9.1,
+"som": "anel_pulso",
+"ganho_db": -18,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 9.6,
+"som": "tick_3",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 9.7,
+"som": "thump_macio",
+"ganho_db": -10,
+"pan": 0,
+"evento": "selo carimba",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 9.76,
+"som": "ding_sucesso",
+"ganho_db": -13,
+"pan": 0.2,
+"evento": "check",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 10.43,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": -0.25,
+"evento": "encolhe na moeda",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 10.63,
+"som": "pop_grave",
+"ganho_db": -10,
+"pan": -0.4,
+"evento": "moeda",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 10.9,
+"som": "pop_suave_1",
+"ganho_db": -15,
+"pan": 0.1,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 11.12,
+"som": "whoosh_curto",
+"ganho_db": -12,
+"pan": 0.2,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 11.2,
+"som": "thump_macio",
+"ganho_db": -9,
+"pan": 0.1,
+"evento": "baixo",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 11.9,
+"som": "whoosh_curto",
+"ganho_db": -11,
+"pan": -0.3,
+"evento": "sai pela esquerda",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.18,
+"som": "slide_ui",
+"ganho_db": -12,
+"pan": -0.2,
+"evento": "bolinha no trilho",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.25,
+"som": "tique_contador",
+"ganho_db": -18,
+"pan": -0.25,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.317,
+"som": "tique_contador",
+"ganho_db": -19,
+"pan": -0.1,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.383,
+"som": "tique_contador",
+"ganho_db": -20,
+"pan": 0,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.45,
+"som": "tique_contador",
+"ganho_db": -21,
+"pan": 0.1,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.517,
+"som": "tique_contador",
+"ganho_db": -22,
+"pan": 0.18,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.583,
+"som": "tique_contador",
+"ganho_db": -23,
+"pan": 0.24,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.717,
+"som": "tique_contador",
+"ganho_db": -24,
+"pan": 0.3,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.85,
+"som": "tique_contador",
+"ganho_db": -25,
+"pan": 0.33,
+"evento": "fantasma freando",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 12.93,
+"som": "ding_sucesso",
+"ganho_db": -14,
+"pan": 0.35,
+"evento": "chegou",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 13.13,
+"som": "pop_suave_2",
+"ganho_db": -13,
+"pan": 0,
+"evento": "entregue",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 13.9,
+"som": "whoosh_grande",
+"ganho_db": -9,
+"pan": 0.2,
+"evento": "iris",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 14.08,
+"som": "tick_2",
+"ganho_db": -21,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 14.25,
+"som": "anel_pulso",
+"ganho_db": -19,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 14.7,
+"som": "pop_grave",
+"ganho_db": -13,
+"pan": 0,
+"evento": "tile",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 14.83,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 14.95,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.07,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.19,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.31,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.43,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.55,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.65,
+"som": "tique_contador",
+"ganho_db": -17,
+"pan": 0,
+"evento": "icone troca",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.82,
+"som": "impacto_revelar",
+"ganho_db": -9,
+"pan": 0,
+"evento": "empresas",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 15.86,
+"som": "brilho_1",
+"ganho_db": -17,
+"pan": 0.15,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 16.4,
+"som": "whoosh_reverso",
+"ganho_db": -10,
+"pan": 0,
+"evento": "encolhe",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 16.55,
+"som": "pop_grave",
+"ganho_db": -14,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 16.74,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "cartao desliza",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 16.84,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": 0,
+"evento": "encaixa",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 17.12,
+"som": "pop_suave_1",
+"ganho_db": -16,
+"pan": 0.3,
+"evento": "check",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 17.64,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "cartao desliza",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 17.74,
+"som": "cartao_2",
+"ganho_db": -12,
+"pan": 0,
+"evento": "encaixa",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 18.02,
+"som": "pop_suave_2",
+"ganho_db": -16,
+"pan": 0.3,
+"evento": "check",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 18.48,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "cartao desliza",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 18.58,
+"som": "cartao_1",
+"ganho_db": -12,
+"pan": 0,
+"evento": "encaixa",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 18.86,
+"som": "pop_suave_3",
+"ganho_db": -16,
+"pan": 0.3,
+"evento": "check",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 19.22,
+"som": "slide_ui",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "cartao desliza",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 19.32,
+"som": "cartao_2",
+"ganho_db": -12,
+"pan": 0,
+"evento": "encaixa",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 19.6,
+"som": "pop_suave_1",
+"ganho_db": -16,
+"pan": 0.3,
+"evento": "check",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 20.36,
+"som": "swipe_vertical",
+"ganho_db": -9,
+"pan": 0.4,
+"evento": "escuro entra",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 20.63,
+"som": "thump_macio",
+"ganho_db": -9,
+"pan": 0,
+"evento": "pino crava",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 20.635,
+"som": "sub_drop",
+"ganho_db": -15,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 20.7,
+"som": "anel_pulso",
+"ganho_db": -16,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 20.75,
+"som": "tick_1",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 21.55,
+"som": "tick_3",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 21.6,
+"som": "whoosh_macio",
+"ganho_db": -9,
+"pan": 0,
+"evento": "mapa abre",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 21.8,
+"som": "pop_suave_1",
+"ganho_db": -20,
+"pan": -0.4,
+"evento": "cidade",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 21.9,
+"som": "pop_suave_2",
+"ganho_db": -20,
+"pan": 0.3,
+"evento": "cidade",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.0,
+"som": "pop_suave_3",
+"ganho_db": -20,
+"pan": 0.1,
+"evento": "cidade",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.1,
+"som": "pop_suave_1",
+"ganho_db": -20,
+"pan": -0.2,
+"evento": "cidade",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.2,
+"som": "impacto_revelar",
+"ganho_db": -12,
+"pan": 0,
+"evento": "Brasil",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.24,
+"som": "brilho_2",
+"ganho_db": -16,
+"pan": 0.1,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.32,
+"som": "pop_suave_2",
+"ganho_db": -20,
+"pan": 0.45,
+"evento": "cidade",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.42,
+"som": "pop_suave_3",
+"ganho_db": -20,
+"pan": 0,
+"evento": "cidade",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 22.95,
+"som": "swipe_vertical",
+"ganho_db": -9,
+"pan": 0,
+"evento": "sai por cima",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 23.14,
+"som": "tick_1",
+"ganho_db": -21,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 23.5,
+"som": "pop_suave_1",
+"ganho_db": -13,
+"pan": -0.45,
+"evento": "seta",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 23.54,
+"som": "pop_suave_3",
+"ganho_db": -13,
+"pan": 0.45,
+"evento": "seta",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 23.64,
+"som": "slide_ui",
+"ganho_db": -12,
+"pan": 0,
+"evento": "pilula aperta",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.11,
+"som": "whoosh_curto",
+"ganho_db": -10,
+"pan": 0.4,
+"evento": "cartao entra",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.51,
+"som": "risco_traco",
+"ganho_db": -17,
+"pan": 0,
+"evento": "pincelada",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.58,
+"som": "pop_suave_1",
+"ganho_db": -19,
+"pan": -0.3,
+"evento": "video no perfil",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.65,
+"som": "pop_suave_2",
+"ganho_db": -19,
+"pan": -0.09999999999999998,
+"evento": "video no perfil",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.72,
+"som": "pop_suave_3",
+"ganho_db": -19,
+"pan": 0.10000000000000003,
+"evento": "video no perfil",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.79,
+"som": "pop_suave_2",
+"ganho_db": -19,
+"pan": 0.3000000000000001,
+"evento": "video no perfil",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 24.83,
+"som": "cartao_1",
+"ganho_db": -15,
+"pan": -0.1,
+"evento": "botao",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 25.0,
+"som": "tick_2",
+"ganho_db": -20,
+"pan": 0.4,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 25.24,
+"som": "tick_4",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 25.76,
+"som": "tick_3",
+"ganho_db": -22,
+"pan": 0,
+"evento": "",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 26.0,
+"som": "clique_ui",
+"ganho_db": -5,
+"pan": 0.05,
+"evento": "toca no link",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 26.23,
+"som": "enviar",
+"ganho_db": -10,
+"pan": 0.2,
+"evento": "mensagem vai",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 26.58,
+"som": "mensagem_chega",
+"ganho_db": -10,
+"pan": -0.2,
+"evento": "resposta",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 27.34,
+"som": "whoosh_curto",
+"ganho_db": -10,
+"pan": 0.3,
+"evento": "aviao decola",
+"tipo": "",
+"material": "",
+"intensidade": 1
+},
+{
+"t": 27.64,
+"som": "whoosh_macio",
+"ganho_db": -11,
+"pan": -0.1,
+"evento": "volta ao inicio",
+"tipo": "",
+"material": "",
+"intensidade": 1
+}
+]

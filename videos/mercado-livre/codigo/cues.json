@@ -1,0 +1,20 @@
+[
+{"t": 0.06, "sfx": "key1", "rel": -9, "nota": "digitação (grupo de 5, conta como 1)"},
+{"t": 0.34, "sfx": "key3", "rel": -9, "nota": "digitação"},
+{"t": 0.66, "sfx": "key2", "rel": -9, "nota": "digitação"},
+{"t": 1.07, "sfx": "key5", "rel": -9, "nota": "digitação"},
+{"t": 1.38, "sfx": "key4", "rel": -9, "nota": "digitação, última letra"},
+{"t": 2.143, "sfx": "clack1", "rel": -4, "nota": "seta clica na lupa"},
+{"t": 2.679, "sfx": "card1", "rel": -6, "nota": "fone pousa no cartão"},
+{"t": 3.064, "sfx": "card2", "rel": -7, "nota": "cafeteira pousa, última das quatro"},
+{"t": 4.286, "sfx": "thump", "rel": -5, "nota": "tênis pisa"},
+{"t": 6.429, "sfx": "madeira1", "rel": -5, "nota": "cafeteira pousa na mesa"},
+{"t": 9.643, "sfx": "tap", "rel": -5, "nota": "último toque no carrinho"},
+{"t": 11.786, "sfx": "caixa_cai2", "rel": -5, "nota": "abas da frente e de trás fecham"},
+{"t": 12.321, "sfx": "carimbo", "rel": -4, "nota": "selo bate na caixa"},
+{"t": 13.929, "sfx": "caixa_baque", "rel": -4, "nota": "caixa cai no capacho"},
+{"t": 15.0, "sfx": "dingdong", "rel": -3, "nota": "campainha: ding em 15,00 e dong em 15,46, iguais aos dois apertos", "ataque": 0.05},
+{"t": 16.607, "sfx": "madeira2", "rel": -6, "nota": "primeira caixa da pilha"},
+{"t": 19.286, "sfx": "plush", "rel": -5, "nota": "as mãos se apertam"},
+{"t": 20.893, "sfx": "thump", "rel": -3, "nota": "\"mercado livre\" bate, a pilha pula"}
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "t": 0.16,
+  "sfx": "whoosh_fast",
+  "gain_db": -15,
+  "pan": 0
+ },
+ {
+  "t": 0.22,
+  "sfx": "thump",
+  "gain_db": -9,
+  "pan": 0
+ },
+ {
+  "t": 0.96,
+  "sfx": "card1",
+  "gain_db": -15,
+  "pan": 0
+ },
+ {
+  "t": 1.12,
+  "sfx": "ui_success",
+  "gain_db": -12,
+  "pan": 0
+ },
+ {
+  "t": 1.18,
+  "sfx": "pop1",
+  "gain_db": -13,
+  "pan": 0
+ },
+ {
+  "t": 1.62,
+  "sfx": "whoosh_big",
+  "gain_db": -21,
+  "pan": 0
+ },
+ {
+  "t": 1.96,
+  "sfx": "whoosh_soft",
+  "gain_db": -16,
+  "pan": 0.3
+ },
+ {
+  "t": 2.32,
+  "sfx": "swipe",
+  "gain_db": -15,
+  "pan": 0.3
+ },
+ {
+  "t": 2.7,
+  "sfx": "pop2",
+  "gain_db": -13,
+  "pan": 0
+ },
+ {
+  "t": 2.98,
+  "sfx": "thump",
+  "gain_db": -7,
+  "pan": 0
+ },
+ {
+  "t": 3.0,
+  "sfx": "snap",
+  "gain_db": -12,
+  "pan": 0
+ },
+ {
+  "t": 3.6,
+  "sfx": "whoosh_fast",
+  "gain_db": -18,
+  "pan": 0
+ },
+ {
+  "t": 3.82,
+  "sfx": "pop3",
+  "gain_db": -12,
+  "pan": -0.4
+ },
+ {
+  "t": 4.45,
+  "sfx": "swipe",
+  "gain_db": -15,
+  "pan": 0
+ },
+ {
+  "t": 4.62,
+  "sfx": "pop1",
+  "gain_db": -12,
+  "pan": 0.4
+ },
+ {
+  "t": 5.19,
+  "sfx": "swipe",
+  "gain_db": -15,
+  "pan": 0
+ },
+ {
+  "t": 5.36,
+  "sfx": "pop2",
+  "gain_db": -12,
+  "pan": -0.4
+ },
+ {
+  "t": 5.8,
+  "sfx": "tap",
+  "gain_db": -9,
+  "pan": 0
+ },
+ {
+  "t": 6.02,
+  "sfx": "whoosh_big",
+  "gain_db": -21,
+  "pan": 0
+ },
+ {
+  "t": 6.28,
+  "sfx": "snap",
+  "gain_db": -10,
+  "pan": 0
+ },
+ {
+  "t": 6.29,
+  "sfx": "thump",
+  "gain_db": -11,
+  "pan": 0
+ },
+ {
+  "t": 6.44,
+  "sfx": "sparkle",
+  "gain_db": -16,
+  "pan": 0.3
+ },
+ {
+  "t": 6.84,
+  "sfx": "card1",
+  "gain_db": -16,
+  "pan": -0.3
+ },
+ {
+  "t": 6.98,
+  "sfx": "card2",
+  "gain_db": -16,
+  "pan": 0
+ },
+ {
+  "t": 7.12,
+  "sfx": "pop3",
+  "gain_db": -17,
+  "pan": 0.4
+ },
+ {
+  "t": 7.4,
+  "sfx": "whoosh_soft",
+  "gain_db": -19,
+  "pan": 0.2
+ },
+ {
+  "t": 7.62,
+  "sfx": "snap",
+  "gain_db": -8,
+  "pan": 0.4
+ },
+ {
+  "t": 7.68,
+  "sfx": "thump",
+  "gain_db": -10,
+  "pan": 0
+ },
+ {
+  "t": 8.2,
+  "sfx": "whoosh_soft",
+  "gain_db": -18,
+  "pan": 0
+ },
+ {
+  "t": 8.5,
+  "sfx": "sparkle",
+  "gain_db": -14,
+  "pan": 0.2
+ }
+]

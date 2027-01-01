@@ -1,0 +1,15 @@
+[
+ {"t": 0.62, "som": "bola_quique", "ganho_db": -11, "pan": -0.3, "evento": "quique 1"},
+ {"t": 1.0, "som": "bola_quique", "ganho_db": -13, "pan": 0, "evento": "quique 2"},
+ {"t": 1.32, "som": "bola_quique", "ganho_db": -14, "pan": 0.25, "evento": "quique 3"},
+ {"t": 1.5, "som": "risco_traco", "ganho_db": -20, "pan": 0, "evento": "sublinhado"},
+ {"t": 2.05, "som": "whoosh_macio", "ganho_db": -12, "pan": 0, "evento": "troca de cena, pico na velocidade maxima"},
+ {"t": 2.42, "som": "cartao_1", "ganho_db": -13, "pan": 0, "evento": "cartao chega"},
+ {"t": 2.6, "som": "pop_suave_1", "ganho_db": -20, "pan": -0.4, "evento": "bola lateral"},
+ {"t": 2.7, "som": "pop_suave_2", "ganho_db": -20, "pan": 0.4, "evento": "bola lateral"},
+ {"t": 2.82, "som": "pop_suave_3", "ganho_db": -20, "pan": 0.4, "evento": "bola lateral"},
+ {"t": 3.48, "som": "anel_pulso", "ganho_db": -15, "pan": 0, "evento": "cartao pulsa"},
+ {"t": 4.1, "som": "whoosh_curto", "ganho_db": -13, "pan": 0, "evento": "circulo abre"},
+ {"t": 4.85, "som": "pop_grave", "ganho_db": -16, "pan": 0, "evento": "pilula"},
+ {"t": 5.2, "som": "clique_ui", "ganho_db": -10, "pan": 0.1, "evento": "clique"}
+]

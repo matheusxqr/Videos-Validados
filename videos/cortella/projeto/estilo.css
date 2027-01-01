@@ -1,0 +1,79 @@
+@font-face { font-family: "Inter Tight"; src: url("assets/fonts/InterTight.ttf"); font-weight: 100 900; }
+
+:root {
+  --verde: rgb(45, 218, 100);
+  --branco: rgb(253, 253, 254);
+  --gelo: rgb(238, 240, 235);
+  --tinta: rgb(8, 10, 6);
+  --preto: rgb(3, 3, 5);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; background: #000; overflow: hidden; }
+#raiz { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; font-family: "Inter Tight", sans-serif; }
+
+.cena, .palco, .camada { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.cena, .corta { overflow: hidden; }
+/* o fundo mora no .palco: nas trocas de cena a câmera leva a cena inteira e a borda dela aparece contra o preto */
+.claro { color: var(--tinta); }
+.claro { --luz: rgb(246,248,243) 0%, rgb(244.2,246.1,241.1) 12.5%, rgb(241,243,238) 25%, rgb(239.7,241.8,236.7) 37.5%, rgb(237.6,239.4,234.6) 50%,
+  rgb(230.1,233.1,226.4) 62.5%, rgb(222.4,226.1,219.2) 75%, rgb(215.8,219.5,210.7) 87.5%, rgb(209.1,215,201.6) 100%; }
+.claro > .palco { background: radial-gradient(ellipse 1039px 1277px at 514.5px 796.6px, var(--luz)); }
+/* o mesmo fundo, 120 px pra fora do quadro: só enquanto a cena entra desfocada, pra beira não misturar com o preto */
+.sobra { position: absolute; inset: -120px; z-index: -1; background: radial-gradient(ellipse 1039px 1277px at 634.5px 916.6px, var(--luz)); }
+.verdao { color: var(--tinta); }
+.verdao > .palco { background: radial-gradient(ellipse 1130px 1238px at 540px 791px,
+  rgb(64,226,112) 0%, rgb(58,226,109) 12.5%, rgb(56,224,108) 25%, rgb(47,220,102) 37.5%, rgb(43,213,96) 50%,
+  rgb(38,202,95) 62.5%, rgb(33,190,87) 75%, rgb(32,185,83) 87.5%, rgb(28,178,79) 100%); }
+.preto { color: var(--branco); }
+.preto > .palco { background: var(--preto); }
+
+/* texto: cada .linha fica com a linha de base em --y; as palavras se centram sozinhas */
+.linha { position: absolute; left: 0; width: 1080px; top: calc((var(--y) - var(--s) * var(--k)) * 1px); height: calc(var(--s) * 1px);
+  font-size: calc(var(--s) * 1px); line-height: 1; display: flex; justify-content: center; align-items: baseline; gap: .2225em; white-space: nowrap; --k: .86377; --m: 1; }
+.linha.mista { --k: calc(.86377 * var(--m)); } /* linha com uma palavra --m vezes maior */
+.linha b { font-weight: inherit; display: block; position: relative; letter-spacing: inherit; }
+.leve { font-weight: 350; letter-spacing: -.0425em; }
+.forte { font-weight: 720; letter-spacing: -.0605em; }
+.linha .pesada { font-weight: 720; letter-spacing: -.0605em; font-size: calc(var(--m) * 1em); }
+.verde.linha, .linha .verde { color: var(--verde); }
+.branca { color: var(--branco); }
+.brilho { color: var(--verde); text-shadow: 0 0 40px rgba(45,218,100,.72); }
+
+.topo { position: absolute; left: 80px; top: 111.5px; width: 920px; padding-top: 9px; display: flex; justify-content: space-between;
+  font-size: 27.55px; line-height: 1; font-weight: 450; letter-spacing: -.0225em; color: rgba(8,10,6,.75); height: 57.5px; border-bottom: 2px solid rgba(8,10,6,.68); }
+
+.circulo { position: absolute; left: calc((var(--x) - var(--r)) * 1px); top: calc((var(--y) - var(--r)) * 1px); width: calc(var(--r) * 2px); height: calc(var(--r) * 2px); border-radius: 50%; }
+.circulo.verde { background: var(--verde); }
+.circulo.branco { background: var(--gelo); }
+.foto { position: absolute; display: block; }
+.cortella { position: absolute; left: 0; top: 0; }
+.cortella img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+.corda { position: absolute; background: url("assets/img/corda.png") 0 0 repeat-x; }
+.copo { left: 304px; top: 825px; width: 466px; height: 1092px; mix-blend-mode: screen; }
+#c12-copo-vao, #c13-copo-vao { visibility: hidden; } /* só nas trocas de cena; quem liga é luz(), no edicao.js */
+.risco { position: absolute; }
+
+#c02-sombra { position: absolute; left: 307px; top: 1712.2px; width: 618px; height: 60px; border-radius: 50%; background: rgba(0,0,0,.336); filter: blur(19px); }
+#c05-sombra { position: absolute; left: 210px; top: 1642.5px; width: 679px; height: 64.4px; border-radius: 50%; background: rgba(0,0,0,.296); filter: blur(27.3px); }
+/* 07: as duas folhas da porteira giram na dobradiça de fora, vistas pela mesma câmera (perspectiva de 1460 px) */
+#c07-curral { position: absolute; left: 20px; top: 1180.6px; width: 1040px; height: 560px; perspective: 1460px; perspective-origin: 520px 20px; }
+.porta { position: absolute; top: 0; width: 520px; height: 560px; fill: rgb(3,4,3); overflow: visible; }
+#c07-porta-e { left: 0; transform-origin: 0 50%; }
+#c07-porta-d { left: 520px; transform-origin: 100% 50%; }
+#c07-chao { position: absolute; left: 0; top: 1668px; width: 1080px; height: 252px; background: rgb(9,12,9); }
+#c09-verde { position: absolute; left: 204px; top: 846px; width: 660px; height: 961px; background: var(--verde); }
+#c09-cinza { position: absolute; left: 204px; top: 846px; width: 660px; height: 961px; background: rgb(204,206,201); overflow: hidden; }
+.risco { left: -.107em; right: -.112em; top: 84.1px; height: 10.8px; background: var(--tinta); transform-origin: 0 50%; }
+#c02-risco { top: 92.5px; }
+.risco.verde { background: var(--verde); }
+/* 03: o leite sobe do chão; a luz é uma sombra branca espalhada */
+#c03-leite { position: absolute; left: -200px; top: 1920px; width: 1480px; height: 300px; background: rgb(251,252,250); box-shadow: 0 0 85px rgba(255,255,255,.89); }
+/* 04: o escurecido é parado na tela e não cobre o que sobra da foto acima dela (aparece claro na troca de cena) */
+#c04-escurece { background: linear-gradient(180deg, rgba(4,4,5,.97) 0px, rgba(4,4,5,.965) 120px, rgba(4,4,5,.95) 240px, rgba(4,4,5,.93) 360px, rgba(4,4,5,.9) 640px, rgba(4,4,5,0) 1010px); }
+/* 04: as cabeças claras que sobram acima do quadro. Só aparecem nos 3 primeiros quadros, desfeitas pelo borrão vertical: basta a luz de cada coluna */
+#c04-acima { position: absolute; left: 0; top: -800px; width: 1080px; height: 800px; background: linear-gradient(90deg, rgb(167,167,167) 0px, rgb(167,167,167) 60px, rgb(164,164,164) 88px, rgb(138,138,138) 116px, rgb(109,109,109) 144px, rgb(95,95,95) 172px, rgb(111,111,111) 200px, rgb(116,116,116) 228px, rgb(85,85,85) 256px, rgb(85,85,85) 284px, rgb(94,94,94) 312px, rgb(96,96,96) 340px, rgb(86,86,86) 368px, rgb(79,79,79) 396px, rgb(79,79,79) 424px, rgb(108,108,108) 452px, rgb(146,146,146) 480px, rgb(149,149,149) 508px, rgb(120,120,120) 536px, rgb(108,108,108) 564px, rgb(107,107,107) 592px, rgb(157,157,157) 620px, rgb(133,133,133) 648px, rgb(133,133,133) 676px, rgb(107,107,107) 704px, rgb(80,80,80) 732px, rgb(69,69,69) 760px, rgb(66,66,66) 788px, rgb(52,52,52) 816px, rgb(54,54,54) 844px, rgb(39,39,39) 872px, rgb(23,23,23) 900px, rgb(47,47,47) 928px, rgb(39,39,39) 956px, rgb(51,51,51) 984px, rgb(50,50,50) 1012px, rgb(50,50,50) 1080px); }
+/* 10: antes da batida a foto está a 38% e deixa ver esta luz do fundo; depois ela cobre tudo */
+#c10 > .palco { background: radial-gradient(ellipse 600px 690px at 537px 1328px, rgb(23,25,20), rgb(3,3,5)); }
+#c10-pingos i { position: absolute; border-radius: 50%; }
+#c11-sombra { position: absolute; left: 0; top: 1700px; width: 600px; height: 180px; filter: blur(22px); }
+#c11-sombra i { position: absolute; left: 37.8px; top: 59.4px; width: 450px; height: 60.4px; border-radius: 50%; background: rgba(0,0,0,.39); transform-origin: 0 50%; }
